@@ -103,17 +103,18 @@ W/m^2 irradiance. J(NO2) is calculated with the provisional NCAR TUV transfer
 function
 
 ```text
-C(SZA) = 1.538e-4 + 1.951e-6 * SZA
+C(SZA) = 1.94990958e-4 - 6.56019924e-7 * SZA + 3.74142627e-8 * SZA^2
 J(NO2) = C(SZA) * UV
 ```
 
 where SZA is in degrees and J(NO2) is in s^-1. The output Parquet preserves
 SZA, the applied coefficient, an explicit provisional-QC/extrapolation flag,
 J(NO2), LR, and log10(LR); `summary.json` records the coefficient parameters
-and provenance. The default QC interval is 21.0–49.8 degrees, the support span
-of the six May 21, 2025 NCAR TUV calculations documented in Callum Flowerday's
-August 14 calibration handoff. The transfer function remains provisional and
-single-day rather than a universal instrument calibration. The interval can be
+and provenance. The default QC interval is 21.0–70.0 degrees, following Callum Flowerday's
+October 1, 2026 email. The quadratic fits six original NCAR TUV points plus
+five extended points at 50, 55, 60, 65, and 70 degrees, with reported fit
+agreement within about 0.5%. That fit agreement does not replace the provisional
+14.9% LR uncertainty budget or establish a universal instrument calibration. The interval can be
 changed with `--tuv-sza-min` and `--tuv-sza-max`; values outside it are retained
 and explicitly flagged as provisional extrapolations. This replaces the complete
 legacy `7.784e-5 * UV / 2.84 * 10` expression rather than adding another scale factor.

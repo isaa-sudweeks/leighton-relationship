@@ -1,0 +1,17 @@
+[
+  {
+    "path": "data/downloads/Hawthorne/20240101_20260728_20260729T004631Z/aqs_analysis_ready.parquet",
+    "bytes": 644813,
+    "sha256": "ab220addb5a5aca9f9de0fa6f7be08a6aaeb6792986f83a131a1d486db32716e"
+  },
+  {
+    "path": "data/UV Data/UV Data All Time HW LP RB.csv",
+    "bytes": 419050,
+    "sha256": "66830b092d1ffeaa2556da502b9305c065a268f26c9f8b080c803ec366988cc9"
+  },
+  {
+    "path": "output/leighton_audit_followup_2026-07-28/full_available_ci_history_air_shed_5.parquet",
+    "bytes": 13398,
+    "sha256": "6d5d429d8145809c3ae6e0a51398655ecfc5fc3d2896dd84c1817791132eea1f"
+  }
+]

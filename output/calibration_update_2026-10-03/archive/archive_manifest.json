@@ -1,0 +1,912 @@
+[
+  {
+    "path": "leighton_analysis_2024_sr_ci/condition_correlations.csv",
+    "bytes": 3003,
+    "sha256": "fcb3a0ccaecb10be056485a589668027676746a9a5c28179614e66df54203195"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/condition_report_metadata.json",
+    "bytes": 1148,
+    "sha256": "eb5fd2d0ebc1b041f75acc7130989e210f0594eb17056a887174ca886e882ea3"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/ho2_inferred_diagnostic.png",
+    "bytes": 145262,
+    "sha256": "50e457029955d5ebe1f119f3c111f28b3981083cbb64d7a9ffa6d0b4a7061f9f"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/hourly_diagnostics_2024_available_observations.parquet",
+    "bytes": 30522,
+    "sha256": "3896f55f9c062b1eadd0bfd036f0ab01e9ff22c5df49e2a7cd04cf82ef254dcb"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/leighton_ratio_2024_available_observations.parquet",
+    "bytes": 73851,
+    "sha256": "4058ad3f4e26f5088a9661e63f388c35a342d503a8369fc85669a5c0dce16cd2"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/leighton_ratio_distributions.png",
+    "bytes": 72461,
+    "sha256": "4047c137fc5df40d9e30ad617c39c0bc3455ac227cc7d19d09832963c0038a86"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/leighton_ratio_timeseries.png",
+    "bytes": 134946,
+    "sha256": "30edde52cb6b46a1a8c25d6b13e3620fa9f107753095bf3efb4523894786523f"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/log10_leighton_ratio_timeseries.png",
+    "bytes": 101509,
+    "sha256": "fef12d1be6e0d2341f7859e64cda9f659f13ec1983f6a3a84b904c5ae32b5114"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/lr_vs_clearing_index.png",
+    "bytes": 68349,
+    "sha256": "21f556bf149dccb1f4fb0147ece44b25cd0797d7aab89bfefcbce4bb05f2d749"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/lr_vs_j.png",
+    "bytes": 69846,
+    "sha256": "5220182f83cf153c9cf14986cedfd796d957ca289cce2da880256f0362af080d"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/lr_vs_no.png",
+    "bytes": 71435,
+    "sha256": "f2c1a1707f47e9ad531b67c0535720e018982e45b3ea643b3457ba3fcd74436e"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/lr_vs_no2.png",
+    "bytes": 67616,
+    "sha256": "c179aee0ec73d8bbc0499d7dd502d48d82a3d7dfe598e1003f24fa213ad8cf1e"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/lr_vs_nox.png",
+    "bytes": 69890,
+    "sha256": "228c862eb2fb8a74a13fe721e17aa01ad636f3cbedd6a6e21694fbe6bcec2f14"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/lr_vs_o3.png",
+    "bytes": 69014,
+    "sha256": "fe054f4aa757099d7be8148a3b21aa2f73d458c3446e8a79eab3ac9fd7517ba4"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/lr_vs_solar_radiation.png",
+    "bytes": 72813,
+    "sha256": "1e14c2e556acbaeda912595ff52892a22e7f5265e373725a04c7908e6b7df757"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/lr_vs_sza.png",
+    "bytes": 70616,
+    "sha256": "0e8d9dd1b962afaff64115e70dbaa0234829570848847f9801fae6d8c0330d8e"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/lr_vs_temperature.png",
+    "bytes": 73040,
+    "sha256": "96e6bb7a9365d24a125ea76a79a6fa8697d18a7dd0db452eea476513c8adf165"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/lr_vs_uv.png",
+    "bytes": 70277,
+    "sha256": "dec59343d9437ece45cf36fb8a1b07faad1845cfcb8f801d9a4045a0a331356d"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/monthly/2024-03_leighton_ratio_timeseries.png",
+    "bytes": 93018,
+    "sha256": "0593795365512c9ad9f679fa4f8d0d28f1e1c7f276bcfc04fd5db78b8d79852e"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/monthly/2024-03_log10_leighton_ratio_timeseries.png",
+    "bytes": 68165,
+    "sha256": "6bed875ae95dc0b8d7d301ebdedda2dd74a90eb3735a23dc01a8945a20cd0460"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/monthly/2024-05_leighton_ratio_timeseries.png",
+    "bytes": 101287,
+    "sha256": "0de6499a7b49830a6d6c68d996a25e4556ddd054bb8d7a9770647de94f24f892"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/monthly/2024-05_log10_leighton_ratio_timeseries.png",
+    "bytes": 73624,
+    "sha256": "cc6d37ce4cf15cb36476593884d4a24ed2eed48448816d6968f250af6a19acab"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/monthly/2024-06_leighton_ratio_timeseries.png",
+    "bytes": 91911,
+    "sha256": "2e5d8d017f9adb79357bee43335582c234fa54384f296374bac35680d3f32dc7"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/monthly/2024-06_log10_leighton_ratio_timeseries.png",
+    "bytes": 71773,
+    "sha256": "eee97429479a1e206e00a4848312b729ce6dcea3fd6c7c2732b2249ffb8e31a3"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/monthly/2024-07_leighton_ratio_timeseries.png",
+    "bytes": 91852,
+    "sha256": "69a207bcf23f6505ec2b1b7b03a4209afe8d31cd2df428d363f0d9de42d446ab"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/monthly/2024-07_log10_leighton_ratio_timeseries.png",
+    "bytes": 68027,
+    "sha256": "18f4bc37af29f5b504dfd273d862a141ac01a11bda3f1ac417294893c9af5974"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/monthly/2024-08_leighton_ratio_timeseries.png",
+    "bytes": 97225,
+    "sha256": "6d79165d760a90e6543395771cb2a100752056c6cd752ab02a9f0f5590ee102f"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/monthly/2024-08_log10_leighton_ratio_timeseries.png",
+    "bytes": 73545,
+    "sha256": "dca76ef16e14b646a9e1776728235859f73f14c53d21d3ab620f80d7e795a526"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/monthly/2024-09_leighton_ratio_timeseries.png",
+    "bytes": 96624,
+    "sha256": "0fae058d546ffc8dde3d0b7be1b0be79cb829241ddd1f45583ae6756dcbf7bf1"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/monthly/2024-09_log10_leighton_ratio_timeseries.png",
+    "bytes": 67972,
+    "sha256": "d6195b52d9d948f5078a0321e5d0124eeadf18d954905250b6cf2f12ff774299"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/monthly_summary.csv",
+    "bytes": 307,
+    "sha256": "8ec88983db9042cfc6f10835f0bcb0291e7dd642837e1d56dec81ffbec5a847c"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/no_threshold_sensitivity.csv",
+    "bytes": 444,
+    "sha256": "2ce1cde2fd6279b875494cfce76bbaaece2c53af81193f15dbd682950efac17b"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/oxidative_regime_summary_2024_available_observations.csv",
+    "bytes": 4787,
+    "sha256": "718aa552a6df1947289a03547b9114d61bd868412520312fb166bb611c1d94aa"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/rox_equiv_vs_clearing_index.png",
+    "bytes": 69332,
+    "sha256": "4cdc6a0e7292b3ba5b6201cd3716edb33ea26a14aa2c696ac3433f6923350022"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/rox_equiv_vs_j.png",
+    "bytes": 67646,
+    "sha256": "efdabaa61f1f758e3d35d9dad1716d27dd5cd9da4ba3e4e3dc2b2658b8edfc52"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/rox_equiv_vs_nox.png",
+    "bytes": 63558,
+    "sha256": "d919f501f87c5ed5033904d07bcca62070bad36ffce5986f6cdc50971ad4fda8"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/rox_equiv_vs_solar_radiation.png",
+    "bytes": 69831,
+    "sha256": "ebbb13410a4489adb44c7dcaf62e3cd2f564d91c3c394a05abfc39d117d2cccf"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/rox_equiv_vs_temperature.png",
+    "bytes": 73710,
+    "sha256": "20a8d889623b5c0e65debe186dc9d9bcfc369ea3f15d2ac04354c428c3cd0b0d"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/rox_equiv_vs_uv.png",
+    "bytes": 66515,
+    "sha256": "13458404f56d59e735f30415a0b045b56796ab1cad13dc7fb56fecbd909710c5"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/summary.json",
+    "bytes": 14270,
+    "sha256": "10b3c5a2824afdf4435bc8134282b6afcc14f3cf54786259c6a975efa91701d0"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/temperature_correction.png",
+    "bytes": 89036,
+    "sha256": "45daab2b29f43aecd8463bee300067a7b1ed4858d45f064df69e663a5e5a3c0e"
+  },
+  {
+    "path": "leighton_analysis_2024_sr_ci/uv_alignment_diagnostic.png",
+    "bytes": 70316,
+    "sha256": "244a6a61218782598a6c7a263c90b7121db43ac3b7e16931addc60380e1abc53"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/condition_correlations.csv",
+    "bytes": 2959,
+    "sha256": "2a388d5f72990cbc7912c81b82d93b3b4804b8a8831a21b4f868fe98b4a7fbdf"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/condition_report_metadata.json",
+    "bytes": 1178,
+    "sha256": "a6a065b6104c572a21ec6c1c9510976a2848d1cda95427b440821ac80fee2e6f"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/ho2_inferred_diagnostic.png",
+    "bytes": 239008,
+    "sha256": "8f541e05c0d42bd138b601359ddaf5fe3c8d2fe222ef9d3aea216883b8c89108"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/hourly_diagnostics_2024_available_observations.parquet",
+    "bytes": 110554,
+    "sha256": "efd566da11b9ae8953c1c6e7a4f1add0c6daf2b4731c026f282a99d31e58ba18"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/leighton_ratio_2024_available_observations.parquet",
+    "bytes": 192109,
+    "sha256": "e9eac6dfac1097f6e823d7ecd093652a7e7eef167de6b2297673fce47afe4d59"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/leighton_ratio_distributions.png",
+    "bytes": 76085,
+    "sha256": "a97d95e427ab2b1e72c62009dd09a3ad14e4e64ac365b4fe051ad10534d4f827"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/leighton_ratio_timeseries.png",
+    "bytes": 301488,
+    "sha256": "17c8884bb0090bd6e565715fb3a256bd3442c3d48d1ddc2ba3ffc95658b8416a"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/log10_leighton_ratio_timeseries.png",
+    "bytes": 254518,
+    "sha256": "266ee20d3497dbf1e9a1ce41369ddf88c7167da7d65ce99a1e137fa1ddc6acb9"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/lr_vs_clearing_index.png",
+    "bytes": 59851,
+    "sha256": "49cf04683e0c236458c468cd19120ac2000adbe28b0cc05a54836af91e76d1ce"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/lr_vs_j.png",
+    "bytes": 165957,
+    "sha256": "22e64c74075845e538e664222d2b3555fbf4462499fa5894719fe1d820e873ca"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/lr_vs_no.png",
+    "bytes": 135519,
+    "sha256": "bc96933fcbbe5dc535eb0338ba608ef4b5596e68f7d1226305e481c4e1986835"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/lr_vs_no2.png",
+    "bytes": 151161,
+    "sha256": "12d22c93587810b97766801b9560df98a1c8f0871ff63902071fb88ee4afb160"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/lr_vs_nox.png",
+    "bytes": 152957,
+    "sha256": "9e46cff78bc6b57cb395c437a4f8716aeb1e0af7a16cba54c42b404f6ecda958"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/lr_vs_o3.png",
+    "bytes": 152136,
+    "sha256": "048846e43f432f2cd8871e083f9a530148aeefadfccbe660176ca17b0986dbac"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/lr_vs_solar_radiation.png",
+    "bytes": 158170,
+    "sha256": "a06cb66f8c2859cff85a8f30899755b044d26d25d646490149ef2779e60200d8"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/lr_vs_sza.png",
+    "bytes": 160062,
+    "sha256": "d3976caf2fb7ef63bef02660184f3759f485a6cf75ff5add3afb1b2c82ca52bc"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/lr_vs_temperature.png",
+    "bytes": 151988,
+    "sha256": "ad0dd35078fe50e34e8ef909e99e6ffc0955607dc8e73ca6f8174bcaad84cd0d"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/lr_vs_uv.png",
+    "bytes": 157915,
+    "sha256": "e668623098ab75e8c88f769d552869bba7cd1473d01fcdcb67c1c98b7cfc74ae"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-01_leighton_ratio_timeseries.png",
+    "bytes": 98580,
+    "sha256": "3966093ed7263230a1c7bc2e957f354f72307298ec8ebb8c5e74397309b0945f"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-01_log10_leighton_ratio_timeseries.png",
+    "bytes": 74455,
+    "sha256": "57681b07f5d58216b49b8e1b27110737ff2704c04e651f3611515c3bc0264d6e"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-02_leighton_ratio_timeseries.png",
+    "bytes": 117573,
+    "sha256": "334809cd981e6570967284c4d7b994c78075f44da79adcb13c982c34d72f0cdf"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-02_log10_leighton_ratio_timeseries.png",
+    "bytes": 89663,
+    "sha256": "94f1e13b8957b10de60d521711b70be6a61c2a7ffda40b9bd25712a27e4b94de"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-03_leighton_ratio_timeseries.png",
+    "bytes": 132913,
+    "sha256": "92a8571d6f6a38dc27fcdb17ad837eb8c318b4836c0f6d72e6d2167c50b9b75a"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-03_log10_leighton_ratio_timeseries.png",
+    "bytes": 104489,
+    "sha256": "f94d2dedf8a872bc9c8c97da2f750d693825ae84aab807118ed999db74b98f59"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-04_leighton_ratio_timeseries.png",
+    "bytes": 144464,
+    "sha256": "a269429a3e5030d4580d8babe23d42cf3bf3ba5b4531fdc1b732ae61f37811d0"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-04_log10_leighton_ratio_timeseries.png",
+    "bytes": 107844,
+    "sha256": "ff68949b7633189db7c6c55e6634eef9c72d499dfef649bcc6668caef8749c5d"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-05_leighton_ratio_timeseries.png",
+    "bytes": 132200,
+    "sha256": "8cea355bb0da17afac3a6ce3d55f597305cd76e355b21a71d2c1fed17a38c721"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-05_log10_leighton_ratio_timeseries.png",
+    "bytes": 98522,
+    "sha256": "1aaae3e51b25e109ff9342c126c09a65811420a90f4c40b1a05d6b40a39461c9"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-06_leighton_ratio_timeseries.png",
+    "bytes": 101942,
+    "sha256": "c2d2a6e97a5b3b0b7131c8f2ca2b3e0c44c4d2b022a50d31ee7582d48fbe6593"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-06_log10_leighton_ratio_timeseries.png",
+    "bytes": 77189,
+    "sha256": "aa8dfdba9a6d1cddc6e66b44b7c6526b1062a64fede8f3579acbfc9dfdfd2650"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-07_leighton_ratio_timeseries.png",
+    "bytes": 124245,
+    "sha256": "9e55f6a6a393f9dae9012e30efca2c7c54bc48f55813650e2faa0b131edc8d25"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-07_log10_leighton_ratio_timeseries.png",
+    "bytes": 89223,
+    "sha256": "8326190ea90ed12729fe12875a0f9d35a7f81881dd3374b0ac5680ea08f4d4c2"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-08_leighton_ratio_timeseries.png",
+    "bytes": 120972,
+    "sha256": "699941be10a3d28790ae8b21c80f8bead9d92a247ac9ae01997fa599088b668f"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-08_log10_leighton_ratio_timeseries.png",
+    "bytes": 91982,
+    "sha256": "527315f54f63ca6fd748604e307843732d86330fd8b5f51382d927a4a396bd71"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-09_leighton_ratio_timeseries.png",
+    "bytes": 121789,
+    "sha256": "103ace0ac2acda3c4023f28a1104c7b2613fa72dfde4df30507b81c44d1cbf1d"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-09_log10_leighton_ratio_timeseries.png",
+    "bytes": 94809,
+    "sha256": "0c7b4c0c2803a528a888f4c83c075cfde3629cc80adc918eeb4e8a1eb5067269"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-10_leighton_ratio_timeseries.png",
+    "bytes": 120755,
+    "sha256": "9371339fe6a48556dda3a29c53e890f5338232ecaf342a619230fdd33d603e30"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-10_log10_leighton_ratio_timeseries.png",
+    "bytes": 95532,
+    "sha256": "d665cf0bea7db6527aee4a9d2f0d51558a9a6a85b302cc6281b068b0873bb2a5"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-11_leighton_ratio_timeseries.png",
+    "bytes": 99304,
+    "sha256": "39f73b3838bfe7e2f6d0069a99eb817fb28bb9e1528440671d9f6d4c3f94bf62"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly/2024-11_log10_leighton_ratio_timeseries.png",
+    "bytes": 79372,
+    "sha256": "987aecae0b386ecbac172b8a828b01f65eaeef3800b69c0336373f06bf950cc1"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/monthly_summary.csv",
+    "bytes": 415,
+    "sha256": "09048183f69cfd0ba9f2d2f5a4bc6b010b278d337949082c52adf0009bb5673f"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/no_threshold_sensitivity.csv",
+    "bytes": 451,
+    "sha256": "8929924a58f4267c774d076f07d09991dacde7cb3ce39fb82f31d51dacc52836"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/oxidative_regime_summary_2024_available_observations.csv",
+    "bytes": 4591,
+    "sha256": "793af2809b0be7ad6cd5a47b52d70f3bbbf8f75c16b49d7cf893200a5714491d"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/rox_equiv_vs_clearing_index.png",
+    "bytes": 68659,
+    "sha256": "41e56a2cbfb7a10c86a81ec5c3b46db9a4754d38658296523f8a1b1568641a1b"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/rox_equiv_vs_j.png",
+    "bytes": 89504,
+    "sha256": "62d6d8461ef458ae0168f8731b018ef26e61a66ac9dacae66eb43e7f6219190b"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/rox_equiv_vs_nox.png",
+    "bytes": 92126,
+    "sha256": "0d84bb85bf95745b847614145cc8c82899167c31f7139a61b086bebbc6ecf861"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/rox_equiv_vs_solar_radiation.png",
+    "bytes": 89742,
+    "sha256": "9631dc44e1656deebca51eb461eb6d86a9f14053b07a0039226ad34e18f064fc"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/rox_equiv_vs_temperature.png",
+    "bytes": 92214,
+    "sha256": "5e3cfb4f6fa79a1e4e394345eb5a16bf076d375983ed2234b4673b68352634a7"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/rox_equiv_vs_uv.png",
+    "bytes": 95045,
+    "sha256": "c97951a407f1bd52a5268ba564bbcec7e35fdc2944495c5d8fd3b644ba8a3151"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/summary.json",
+    "bytes": 13681,
+    "sha256": "a4d3fb592a6fba12024ec46c62aafcf7055558b6835ef30775a4fe81f6313bed"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/temperature_correction.png",
+    "bytes": 222659,
+    "sha256": "cde928104dbb35100380a003d8d38d53abeba1f1d504f41669f3854c66d8a05f"
+  },
+  {
+    "path": "leighton_analysis_2024_unfiltered/uv_alignment_diagnostic.png",
+    "bytes": 70316,
+    "sha256": "244a6a61218782598a6c7a263c90b7121db43ac3b7e16931addc60380e1abc53"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/condition_correlations.csv",
+    "bytes": 3003,
+    "sha256": "f1feb646dfd07e201b84789e6030a685fe14279f2a8f346c85fd07ab9fdf6885"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/condition_report_metadata.json",
+    "bytes": 1148,
+    "sha256": "1a47efa885a53e6acdd8a23a45b58bf0190cd8cf82c49b333d22a9829c60907f"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/ho2_inferred_diagnostic.png",
+    "bytes": 135058,
+    "sha256": "0c79c5f3b87b0c2c1e093447908133a656af2ac92caadc25dd26d28fd75a0b6a"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/hourly_diagnostics_2025_available_observations.parquet",
+    "bytes": 24855,
+    "sha256": "337d00d9ddfb9b3bc4a166aa5e2518074744f41ea1dfed3fcc7c12ada49e9584"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/leighton_ratio_2025_available_observations.parquet",
+    "bytes": 64198,
+    "sha256": "4d89a659cfdfc21649122b464e014fc775bdb334a1eb4bb923104bce33be10c8"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/leighton_ratio_distributions.png",
+    "bytes": 69939,
+    "sha256": "9a1209c18d9c6d10c06674d88c425eecf8a9bbbd307e147a2a1bacf28bc7c728"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/leighton_ratio_timeseries.png",
+    "bytes": 118539,
+    "sha256": "994bb16248dd9d1ee8bd8c6b5848fa970a85ed10f012fdad334d269a0efc36b9"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/log10_leighton_ratio_timeseries.png",
+    "bytes": 87308,
+    "sha256": "ccbee80be15c84e2464dbd0bba8869cf9b07ce61822196f4a4f5d5a6cc0207db"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/lr_vs_clearing_index.png",
+    "bytes": 60771,
+    "sha256": "e7a507e4805f53cc85548630e9ee91a42cd6c858effb6fc1711d3a3a8526a802"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/lr_vs_j.png",
+    "bytes": 62407,
+    "sha256": "5b9448b19d7197a42d52a3dd29bad6b3f8a82594f964c93b73cc18b2c30704f9"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/lr_vs_no.png",
+    "bytes": 61287,
+    "sha256": "74d1982e153b62c0dfe1a0e51309469e1aaf32362a67213eaf6ad97f71435160"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/lr_vs_no2.png",
+    "bytes": 57366,
+    "sha256": "bd011c966ec1d2f0f4ab3c707a93a1de853b4d8cb69cc7a24ca7c62c1f5357c5"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/lr_vs_nox.png",
+    "bytes": 56807,
+    "sha256": "6ab519cb4e557b07ea52b2bfdd2736471f3f08e2e00a355f6d4069a9bb519b9b"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/lr_vs_o3.png",
+    "bytes": 58801,
+    "sha256": "2232840f67d47316382cde27c8bac4c42db31341675409c985a056eed1257d91"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/lr_vs_solar_radiation.png",
+    "bytes": 63305,
+    "sha256": "8fa13d2b905d477d9154f40d9b851083d511925b9998cb4bea1c56d2484bf067"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/lr_vs_sza.png",
+    "bytes": 61383,
+    "sha256": "59ba054078baf2ecc41e59911df2a0a50f97b447e44a9867b688035ac0529775"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/lr_vs_temperature.png",
+    "bytes": 64970,
+    "sha256": "9db18dda37e25a019a84fcde1d77a47c773d88c2edd421a4572b258669db5c36"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/lr_vs_uv.png",
+    "bytes": 60262,
+    "sha256": "aa162d92a343335b21264347c3a396d8d4ab8961cd7eb8d97a94fb480e8cf860"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/monthly/2025-05_leighton_ratio_timeseries.png",
+    "bytes": 96594,
+    "sha256": "744c2e891c8664da296133c48048c38be9f569172fc328fbed573849062ed130"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/monthly/2025-05_log10_leighton_ratio_timeseries.png",
+    "bytes": 72393,
+    "sha256": "3c9b71ccdf7e8388b3b240f5f2ff564a99939092d34becf2a328c56ff71423be"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/monthly/2025-06_leighton_ratio_timeseries.png",
+    "bytes": 88720,
+    "sha256": "79df59fa56c8b3d6d74a44d9aad0e47d09a6c00dd304fb8c5fa5bb663bbf9d14"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/monthly/2025-06_log10_leighton_ratio_timeseries.png",
+    "bytes": 66337,
+    "sha256": "8ab9681eb87b59d5f24f9c8f26258def8fbd22f8b24c2aa6d100e30808ce5929"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/monthly/2025-07_leighton_ratio_timeseries.png",
+    "bytes": 85676,
+    "sha256": "bf86fa19f1b959952c1479bd1d99d2bf9caad2410d169cc08ea0661bf0628db5"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/monthly/2025-07_log10_leighton_ratio_timeseries.png",
+    "bytes": 64475,
+    "sha256": "61ac8e05b9a00d1438c86138ec6611ff2cd2edb8a23547584b191ae5c160d5b4"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/monthly/2025-08_leighton_ratio_timeseries.png",
+    "bytes": 94733,
+    "sha256": "b03ec488ec2bd127cedfde8167eec20654587bc4105391fa51ec6860103d9eb0"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/monthly/2025-08_log10_leighton_ratio_timeseries.png",
+    "bytes": 70528,
+    "sha256": "c6f8fbe08fb8c09318fc1da707d730af1df2fbbdccbe56bd54063c6fd1b6d9e1"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/monthly/2025-09_leighton_ratio_timeseries.png",
+    "bytes": 91730,
+    "sha256": "3cb3a09a9670ab7abac4c031a5f1e6da6c92f2309b2b39e26a0ea3210d4bcc10"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/monthly/2025-09_log10_leighton_ratio_timeseries.png",
+    "bytes": 67795,
+    "sha256": "f95067e236e7a85e9f196478ef2da13b582c5629f2a8bcc82d872be1daaa4359"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/monthly_summary.csv",
+    "bytes": 289,
+    "sha256": "2161f6c3ba6df5fcee959947f6d0035f8bb32ede074d8e06f1a3412982a420a0"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/no_threshold_sensitivity.csv",
+    "bytes": 444,
+    "sha256": "5d4405b2f56f20ba9f570efd57010a3f5cebd33bc871f1538c2e131a83b97f3c"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/oxidative_regime_summary_2025_available_observations.csv",
+    "bytes": 4700,
+    "sha256": "32dc9ffb9e6a8ddf384cf9825c3dae88001330630aad24bdc9301b4521b84dae"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/rox_equiv_vs_clearing_index.png",
+    "bytes": 67364,
+    "sha256": "8542156615ce67c25d3522e005e625d32e21e5408399ca303a1cc498967461ee"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/rox_equiv_vs_j.png",
+    "bytes": 67360,
+    "sha256": "271cb5c666bd79f658120eb7a22043d0e93c5d01af2bd0e4695e7ece95b39a15"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/rox_equiv_vs_nox.png",
+    "bytes": 62566,
+    "sha256": "b0588ed4feb98f82374881748348801f405dd7c80a0d40bce486b4e9fe71deab"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/rox_equiv_vs_solar_radiation.png",
+    "bytes": 68696,
+    "sha256": "b385b062d412ef7ff804585433dc98c24a5045f2b82206d2feac2416f9a3aac3"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/rox_equiv_vs_temperature.png",
+    "bytes": 70394,
+    "sha256": "e07b0ef7d69ab4ca6829df83952b53218f4eaf89c3dcf0e8fee9a48ba1b63cf6"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/rox_equiv_vs_uv.png",
+    "bytes": 65483,
+    "sha256": "9ca1cdd146aa5d350beb385f2c8310536440536ea19e4a0b7c72e3565a9d2849"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/summary.json",
+    "bytes": 14261,
+    "sha256": "0b1960d9fca81867ad05f85ca125a984c58e64dd9befd110570508b5ad9e7622"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/temperature_correction.png",
+    "bytes": 79943,
+    "sha256": "ef65604da4d18a57e8677010693771f43e05226037dd2378c04a875d38c1bcbe"
+  },
+  {
+    "path": "leighton_analysis_2025_sr_ci/uv_alignment_diagnostic.png",
+    "bytes": 71963,
+    "sha256": "c49646b3208d04ef519d2062cd4a96d0d9608d63c2cd72632b8e3d2360758b19"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/condition_correlations.csv",
+    "bytes": 2972,
+    "sha256": "01e84b8e9b5913ee2895aae3e03112f1b7a70ecceb5f58985dcabd77b766ff64"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/condition_report_metadata.json",
+    "bytes": 1178,
+    "sha256": "d4584e9cd58f1102d70a4e2b462ff771b7dd78d59c3ea01bf602b097afb2b1d2"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/ho2_inferred_diagnostic.png",
+    "bytes": 203503,
+    "sha256": "8d8e8ce2f0d00f00e7bb6aeb1591fa7296ee1abfdb81520206327e59a27d8108"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/hourly_diagnostics_2025_available_observations.parquet",
+    "bytes": 70762,
+    "sha256": "f2986aa3914c04838b1e98bee039b58f1e9b8378ee22c939899392e9bca4a418"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/leighton_ratio_2025_available_observations.parquet",
+    "bytes": 131147,
+    "sha256": "fe147060d5f404dd66c3cfc0844923fe235a993c86fcaf8586e74e078f31523d"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/leighton_ratio_distributions.png",
+    "bytes": 75233,
+    "sha256": "28e0b5402b49ef663d92052199e764dde8dabe49523e6f9c3956f9d6035d97cb"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/leighton_ratio_timeseries.png",
+    "bytes": 225816,
+    "sha256": "fccc24a41ad431116ba3f59c2bc8debe0054cb6712148afeb297328d98490447"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/log10_leighton_ratio_timeseries.png",
+    "bytes": 163846,
+    "sha256": "7423882836ebdac39059cd1c4e75efcbcaa251fe9e5de1fafae7566705a2a777"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/lr_vs_clearing_index.png",
+    "bytes": 59996,
+    "sha256": "1480a43e52bc3f9ad70c28c4b39b3b4c849a1ae4bc4b9c9b86645c5936080fe3"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/lr_vs_j.png",
+    "bytes": 104963,
+    "sha256": "b46f78a12952941294016a03b865ee0f9eedd3a94f4c0e21c55967560ad661e6"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/lr_vs_no.png",
+    "bytes": 103176,
+    "sha256": "50e67dbf7f291157c14bc844b8f7cccd600a8e990913de105f4e9db38a75fa0e"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/lr_vs_no2.png",
+    "bytes": 118851,
+    "sha256": "c4db46689afa7afe756167dbbfa8a99aab7c8fb6561935bb58c7b61563d5e0e9"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/lr_vs_nox.png",
+    "bytes": 123513,
+    "sha256": "835c3dbbe55136855c20172267c78234235e8a06b24e976e270692316a1b7808"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/lr_vs_o3.png",
+    "bytes": 111604,
+    "sha256": "de6d98c7d6dd13de16c8c65cb4541d9b5a1ebe4386934b27057eaf37342018e5"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/lr_vs_solar_radiation.png",
+    "bytes": 100787,
+    "sha256": "e5d1b16e959cafe2638e51acdf127a9efb410210aad058f969be26fb6005cb0d"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/lr_vs_sza.png",
+    "bytes": 107667,
+    "sha256": "8c0ca09086997c11fe67a5b92cea176df9330f00ccb8e775ac1d81be502e3ffb"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/lr_vs_temperature.png",
+    "bytes": 106439,
+    "sha256": "2214414c1939e93c67fa3ed79c0f307cb922ba71a61ee1da43b6589ebd4a768c"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/lr_vs_uv.png",
+    "bytes": 120590,
+    "sha256": "d66ffc225745c777b31637bc260978e1e7fc1f485dcdad8a630c8230aaf4b0f8"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-01_leighton_ratio_timeseries.png",
+    "bytes": 87174,
+    "sha256": "ae5c6e085a5fa305cdb5833edb9126dd342731a9213aaee011cf9062fde8a7d1"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-01_log10_leighton_ratio_timeseries.png",
+    "bytes": 70595,
+    "sha256": "2308ba8d44a25ccc9c96cf5a183509a8eea5cfe89d0d75acb80225b7f4195180"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-02_leighton_ratio_timeseries.png",
+    "bytes": 105780,
+    "sha256": "4eb7f2a956bd53b778a4f3af0cd2b8c0f6724e7ffdf3576e14229cacf67dbfe2"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-02_log10_leighton_ratio_timeseries.png",
+    "bytes": 78714,
+    "sha256": "fc8699b85b381bf795d33aae67191c10721d4d3d8c509b421d427bf584a1f100"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-03_leighton_ratio_timeseries.png",
+    "bytes": 121294,
+    "sha256": "a5086d28b108d1c1dd53586d186dc4bfe0a066f3c2119223f248b128edd1a26e"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-03_log10_leighton_ratio_timeseries.png",
+    "bytes": 96899,
+    "sha256": "139d053a7d7ab699bfa108cf9299f136a47c6c815596ec7980aca0097210982d"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-04_leighton_ratio_timeseries.png",
+    "bytes": 108000,
+    "sha256": "21582c2c8c5402498c792a69ed254540572adc0a3f5d7e0a4bca722ddc42459e"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-04_log10_leighton_ratio_timeseries.png",
+    "bytes": 83819,
+    "sha256": "a860a91a2ca34675b32a204de32ce78dce56228f884d75442e202233fee91398"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-05_leighton_ratio_timeseries.png",
+    "bytes": 101570,
+    "sha256": "e480deeeac7c867e2ff7289b2596ef25d1b44ba4a9a421b6cd49aae374adbc4a"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-05_log10_leighton_ratio_timeseries.png",
+    "bytes": 76609,
+    "sha256": "5c83c0cf72c6686990d94e2f3223685d9ad94403a83870d80adb7b25ae066e83"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-06_leighton_ratio_timeseries.png",
+    "bytes": 104590,
+    "sha256": "3e5e7ac5e2c6dbed6fb702791b1e5f6ff5e11e11073f64ba378750bf7ac25d38"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-06_log10_leighton_ratio_timeseries.png",
+    "bytes": 79716,
+    "sha256": "28f13754c328ea926c622515dba853342b51cefa2774f4dde1467e6bc06c1cb3"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-07_leighton_ratio_timeseries.png",
+    "bytes": 114464,
+    "sha256": "7a2a3e4b05f22788303f833ac68319fcc112a8c143a1eacaff502c7383865a9c"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-07_log10_leighton_ratio_timeseries.png",
+    "bytes": 87229,
+    "sha256": "e010f8d6f347576710bb40f5a10daa08cfca5a84578db9954f55ded5e44e2446"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-08_leighton_ratio_timeseries.png",
+    "bytes": 114475,
+    "sha256": "ef5f4d7c387756416630ba7a1e17c72608e7de7deebf1bca2a8c89598a4211bf"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-08_log10_leighton_ratio_timeseries.png",
+    "bytes": 87688,
+    "sha256": "0b292be1cbd8ed9a8eb515be3dabf85fbbfe76e60353f21460ea0d4fd6025535"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-09_leighton_ratio_timeseries.png",
+    "bytes": 127423,
+    "sha256": "2a65d0eb46cb266d86b882533f2a5bd2a3c0af17a3a35b178394eced52fff5aa"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly/2025-09_log10_leighton_ratio_timeseries.png",
+    "bytes": 97509,
+    "sha256": "55dc06da6a40adf98ff7bef5b49672cbcedddb0f392d062d7c0a07b567239466"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/monthly_summary.csv",
+    "bytes": 368,
+    "sha256": "09f6597d256994e77608bd596bbf2fc2da57ee47e68ae36560a15f1034342908"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/no_threshold_sensitivity.csv",
+    "bytes": 448,
+    "sha256": "111e9f63d565ab584d73ed12d6a970e3214d55ba10d8d73aa4034b9e6fcf7f5b"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/oxidative_regime_summary_2025_available_observations.csv",
+    "bytes": 4559,
+    "sha256": "e4853d047a1f58e72ac70b414d491549b899efc5874c35944b65e8792041b650"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/rox_equiv_vs_clearing_index.png",
+    "bytes": 68810,
+    "sha256": "ea1626d85a960c91c53d89868efc94b8ab8b5282f89fc87b13f8c3e1b797a945"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/rox_equiv_vs_j.png",
+    "bytes": 94712,
+    "sha256": "28bf816f62f2470280ed8d9c2bdd42e27f5531090b7ea8f5aad7f1d3043a7d46"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/rox_equiv_vs_nox.png",
+    "bytes": 89492,
+    "sha256": "cf2d193ce20c84597cd26ef5f12b112ddf31c58a88cd0faac761f770eafca96e"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/rox_equiv_vs_solar_radiation.png",
+    "bytes": 92946,
+    "sha256": "6c26c1974131316d69876cb5ccdef42db7b94478042c6ec8a1ff7a92425ade84"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/rox_equiv_vs_temperature.png",
+    "bytes": 94715,
+    "sha256": "9d3f178f618b75608e16d311ba7a55f75e1dbc97b5a5e857c76e772e5f0ace3f"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/rox_equiv_vs_uv.png",
+    "bytes": 101579,
+    "sha256": "5c5db79cf80f84b835cde15e4bac286310fdf6b751477bbd35cf168cd5a17d4e"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/summary.json",
+    "bytes": 13677,
+    "sha256": "91aa5acb300fba1be77377f44346dc0c809e9038f97b18ed1aeab22a1ee29277"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/temperature_correction.png",
+    "bytes": 166463,
+    "sha256": "5a140ba99d5d9fcf47fb4f7e902eb7dd6da5a51909bae4c247dfcf07f985329c"
+  },
+  {
+    "path": "leighton_analysis_2025_unfiltered/uv_alignment_diagnostic.png",
+    "bytes": 71963,
+    "sha256": "c49646b3208d04ef519d2062cd4a96d0d9608d63c2cd72632b8e3d2360758b19"
+  }
+]

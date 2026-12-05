@@ -1,0 +1,17 @@
+year,mode_name,flag,old_true,new_true,false_to_true,true_to_false
+2024,unfiltered,tuv_sza_extrapolated,264,14,0,250
+2024,unfiltered,LR_gt_1p5,96,96,2,2
+2024,unfiltered,LR_gt_2,33,32,0,1
+2024,unfiltered,LR_robustly_gt_1,150,152,4,2
+2024,sr_ci,tuv_sza_extrapolated,4,4,0,0
+2024,sr_ci,LR_gt_1p5,22,22,1,1
+2024,sr_ci,LR_gt_2,9,9,0,0
+2024,sr_ci,LR_robustly_gt_1,27,27,0,0
+2025,unfiltered,tuv_sza_extrapolated,113,16,0,97
+2025,unfiltered,LR_gt_1p5,96,93,2,5
+2025,unfiltered,LR_gt_2,31,31,1,1
+2025,unfiltered,LR_robustly_gt_1,174,173,1,2
+2025,sr_ci,tuv_sza_extrapolated,5,5,0,0
+2025,sr_ci,LR_gt_1p5,22,20,0,2
+2025,sr_ci,LR_gt_2,7,7,1,1
+2025,sr_ci,LR_robustly_gt_1,31,31,0,0

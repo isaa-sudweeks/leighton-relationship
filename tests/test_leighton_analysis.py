@@ -19,6 +19,7 @@ from leighton_relationship_analysis import (
     JPL_NO_O3_ACTIVATION_OVER_R_K,
     JPL_NO_O3_PREFACTOR,
     TUV_SZA_INTERCEPT_M2_W_S,
+    TUV_SZA_QUADRATIC_M2_W_S_DEG2,
     TUV_SZA_SLOPE_M2_W_S_DEG,
     apply_no_threshold,
     build_hourly_diagnostics,
@@ -101,12 +102,12 @@ class LeightonAnalysisTests(unittest.TestCase):
 
     def test_default_sza_bounds_match_documented_tuv_support_points(self):
         self.assertEqual(DEFAULT_TUV_QC_SZA_MIN_DEG, 21.0)
-        self.assertEqual(DEFAULT_TUV_QC_SZA_MAX_DEG, 49.8)
+        self.assertEqual(DEFAULT_TUV_QC_SZA_MAX_DEG, 70.0)
 
     @patch("leighton_relationship_analysis.calculate_solar_zenith_angle")
     def test_documented_tuv_support_bounds_are_inclusive(self, mock_sza):
         index = pd.date_range("2025-05-21 10:00", periods=4, freq="h")
-        mock_sza.return_value = pd.Series([20.9, 21.0, 49.8, 49.9], index=index)
+        mock_sza.return_value = pd.Series([20.9, 21.0, 70.0, 70.1], index=index)
         data = pd.DataFrame(
             {
                 "Temp": [70.0] * 4,
@@ -217,18 +218,29 @@ class LeightonAnalysisTests(unittest.TestCase):
         self.assertTrue(result["NO_qualifier"].isna().all())
 
     def test_tuv_sza_transfer_function_matches_email_equation(self):
-        uv = pd.Series([20.0, 20.0])
-        sza = pd.Series([0.0, 45.0])
+        uv = pd.Series([0.0, 20.0, 20.0, 20.0, 20.0])
+        sza = pd.Series([0.0, 21.0, 45.0, 60.0, 70.0])
 
         j_no2, coefficient = calculate_tuv_j_no2(uv, sza)
 
-        self.assertAlmostEqual(coefficient.iloc[0], TUV_SZA_INTERCEPT_M2_W_S)
-        self.assertAlmostEqual(
-            coefficient.iloc[1],
-            TUV_SZA_INTERCEPT_M2_W_S
-            + 45.0 * TUV_SZA_SLOPE_M2_W_S_DEG,
-        )
-        self.assertAlmostEqual(j_no2.iloc[1], coefficient.iloc[1] * 20.0)
+        self.assertEqual(TUV_SZA_INTERCEPT_M2_W_S, 1.94990958e-4)
+        self.assertEqual(TUV_SZA_SLOPE_M2_W_S_DEG, -6.56019924e-7)
+        self.assertEqual(TUV_SZA_QUADRATIC_M2_W_S_DEG2, 3.74142627e-8)
+        for position, angle in enumerate(sza):
+            with self.subTest(sza=angle):
+                expected_coefficient = (
+                    1.94990958e-4
+                    - 6.56019924e-7 * angle
+                    + 3.74142627e-8 * angle**2
+                )
+                self.assertAlmostEqual(
+                    coefficient.iloc[position], expected_coefficient, places=14
+                )
+                self.assertAlmostEqual(
+                    j_no2.iloc[position],
+                    expected_coefficient * uv.iloc[position],
+                    places=14,
+                )
 
     def test_solar_zenith_is_near_zenith_at_equinox_equatorial_noon(self):
         timestamps = pd.Series(pd.to_datetime(["2025-03-20 12:00Z"]))
@@ -261,7 +273,7 @@ class LeightonAnalysisTests(unittest.TestCase):
         self.assertTrue(result["solar_zenith_angle_deg"].between(0, 90).all())
         self.assertEqual(
             result["j_calibration_method"].iloc[0],
-            "provisional_tuv_sza_linear",
+            "provisional_tuv_sza_quadratic",
         )
         self.assertIn("tuv_sza_extrapolated", result)
 
@@ -608,6 +620,19 @@ class LeightonAnalysisTests(unittest.TestCase):
                 "not_retrieved_unverified",
             )
             self.assertIn("partial", summary["uncertainty"]["scope"])
+            assumptions = summary["scientific_assumptions_to_validate"]
+            self.assertEqual(
+                assumptions["j_calibration_method"],
+                "provisional_tuv_sza_quadratic",
+            )
+            self.assertIn("2026-10-01", assumptions["j_calibration_source"])
+            self.assertEqual(
+                assumptions["tuv_sza_quadratic_m2_w_s_deg2"],
+                3.74142627e-8,
+            )
+            self.assertEqual(
+                assumptions["tuv_provisional_qc_sza_range_deg"], [21.0, 70.0]
+            )
             self.assertEqual(
                 summary["ho2_diagnostic"]["path"],
                 "ho2_inferred_diagnostic.png",

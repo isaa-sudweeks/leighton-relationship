@@ -26,7 +26,7 @@
     "uv_hour_shift": null,
     "uv_alignment_max_shift": 3,
     "tuv_qc_sza_min_deg": 21.0,
-    "tuv_qc_sza_max_deg": 49.8,
+    "tuv_qc_sza_max_deg": 70.0,
     "ci_history_path": "output/leighton_audit_followup_2026-07-28/full_available_ci_history_air_shed_5.parquet"
   },
   "row_accounting": {
@@ -128,19 +128,19 @@
   },
   "all_observations": {
     "count": 87,
-    "median": 0.8871896598212301,
-    "p10": 0.28867160954749926,
-    "p90": 1.9448650728592862,
-    "minimum": 0.1740450150504229,
-    "maximum": 2.9476757928786164
+    "median": 0.8890599298230615,
+    "p10": 0.28719568686821106,
+    "p90": 1.9330310661081571,
+    "minimum": 0.1743419964516605,
+    "maximum": 2.8945047978670093
   },
   "daytime_window": {
     "count": 87,
-    "median": 0.8871896598212301,
-    "p10": 0.28867160954749926,
-    "p90": 1.9448650728592862,
-    "minimum": 0.1740450150504229,
-    "maximum": 2.9476757928786164
+    "median": 0.8890599298230615,
+    "p10": 0.28719568686821106,
+    "p90": 1.9330310661081571,
+    "minimum": 0.1743419964516605,
+    "maximum": 2.8945047978670093
   },
   "outside_window": {
     "count": 0,
@@ -151,19 +151,20 @@
     "maximum": null
   },
   "scientific_assumptions_to_validate": {
-    "j_calibration_method": "provisional_tuv_sza_linear",
-    "j_calibration_source": "Callum Flowerday 2026-08-14 Leighton_Relationship_J_NO2_Calibration_Handoff.docx, with 2026-08-18 email correction",
+    "j_calibration_method": "provisional_tuv_sza_quadratic",
+    "j_calibration_source": "Callum Flowerday 2026-10-01 email, RE: Leighton Relationship Update",
     "uv_units": "W m^-2",
     "solar_zenith_angle_units": "degrees",
     "j_units": "s^-1",
-    "tuv_sza_intercept_m2_w_s": 0.0001538,
-    "tuv_sza_slope_m2_w_s_deg": 1.951e-06,
+    "tuv_sza_intercept_m2_w_s": 0.000194990958,
+    "tuv_sza_slope_m2_w_s_deg": -6.56019924e-07,
+    "tuv_sza_quadratic_m2_w_s_deg2": 3.74142627e-08,
     "tuv_provisional_qc_sza_range_deg": [
       21.0,
-      49.8
+      70.0
     ],
-    "tuv_sza_range_status": "documented_single_day_TUV_support_range",
-    "tuv_sza_range_basis": "six May 21, 2025 NCAR TUV calculations in Callum's 2026-08-14 handoff",
+    "tuv_sza_range_status": "documented_extended_TUV_support_range",
+    "tuv_sza_range_basis": "six original May 21, 2025 NCAR TUV calculations plus five points at 50, 55, 60, 65, and 70 degrees in Callum's 2026-10-01 email",
     "sza_extrapolated_rows": 4,
     "sza_method": "NOAA fractional-year solar-position approximation",
     "no_o3_rate_constant_method": "JPL_20_arrhenius",
@@ -391,49 +392,49 @@
       "minimum_no_ppb": 0.0,
       "operator": ">",
       "count": 103,
-      "median_lr": 1.045473839105465,
-      "p90_lr": 2.910602846342923,
-      "max_lr": 6.915065951944701
+      "median_lr": 1.0310968135629799,
+      "p90_lr": 2.861476718143679,
+      "max_lr": 6.787514768573593
     },
     {
       "minimum_no_ppb": 0.05,
       "operator": ">",
       "count": 103,
-      "median_lr": 1.045473839105465,
-      "p90_lr": 2.910602846342923,
-      "max_lr": 6.915065951944701
+      "median_lr": 1.0310968135629799,
+      "p90_lr": 2.861476718143679,
+      "max_lr": 6.787514768573593
     },
     {
       "minimum_no_ppb": 0.1,
       "operator": ">",
       "count": 96,
-      "median_lr": 0.9459897947678828,
-      "p90_lr": 2.460446277324407,
-      "max_lr": 3.911201561036086
+      "median_lr": 0.9426904871674934,
+      "p90_lr": 2.45736330219182,
+      "max_lr": 3.846890130720278
     },
     {
       "minimum_no_ppb": 0.2,
       "operator": ">",
       "count": 87,
-      "median_lr": 0.8871896598212301,
-      "p90_lr": 1.9448650728592862,
-      "max_lr": 2.9476757928786164
+      "median_lr": 0.8890599298230615,
+      "p90_lr": 1.9330310661081571,
+      "max_lr": 2.8945047978670093
     },
     {
       "minimum_no_ppb": 0.5,
       "operator": ">",
       "count": 72,
-      "median_lr": 0.6321359502770343,
-      "p90_lr": 1.4940556110237586,
-      "max_lr": 1.8278161823948824
+      "median_lr": 0.6237238952844222,
+      "p90_lr": 1.4995713050786943,
+      "max_lr": 1.7962952458632457
     },
     {
       "minimum_no_ppb": 1.0,
       "operator": ">",
       "count": 55,
-      "median_lr": 0.49653502117016535,
-      "p90_lr": 1.01921008372315,
-      "max_lr": 1.1584495884200199
+      "median_lr": 0.49397994365979286,
+      "p90_lr": 1.0060705776532155,
+      "max_lr": 1.156917696636041
     }
   ],
   "ho2_diagnostic": {
