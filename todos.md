@@ -39,7 +39,7 @@ the confirmed downstream excess-oxidation and radical-equivalent diagnostics.
 - [x] Rerun 2024 and 2025 primary and SR/CI analyses using the same inputs and
   cached clearing-index history, preserving filters, kinetics, and uncertainty.
 - [x] Generate monthly and SZA/season comparisons with observation invariants.
-- [ ] Send the refreshed annual ZIPs and comparison to Callum.
+- [x] Send the refreshed annual plots to Callum (October 12 email).
 
 ## Next recommended task
 
@@ -49,10 +49,12 @@ condition plots and statistics were subsequently implemented and delivered.
 
 ## Analysis foundations and full-period run
 
-- [x] Use 14.9% as the provisional total relative LR uncertainty in plots and
+- [x] Use 31.6% as the nominal relative LR uncertainty in plots and
   outputs, calculated point by point so the absolute uncertainty reflects each
-  observation. Implemented as `abs(LR) * 0.149`, with the supplied component
-  budget retained in output metadata.
+  observation. Implemented as `abs(LR) * 0.316`, with the manuscript
+  component budget retained in output metadata.
+- [x] Regenerate supplemental Figure S7 with equivalent RO2 in units of
+  10⁹ molecules cm⁻³.
 - [x] Use the JPL Evaluation 20 NO + O3 expression confirmed in Callum's
   September 16 email: `3.0e-12 * exp(-1500 / T)`.
 - [x] Incorporate the JPL uncertainty for the NO + O3 rate term if it can be

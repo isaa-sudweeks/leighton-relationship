@@ -385,7 +385,7 @@ class LeightonAnalysisTests(unittest.TestCase):
         self.assertEqual(result["tuv_sza_extrapolated"].tolist(), [True, True])
         self.assertTrue(result["J"].notna().all())
 
-    def test_provisional_uncertainty_is_row_level_fourteen_point_nine_percent(self):
+    def test_provisional_uncertainty_is_row_level_thirty_one_point_six_percent(self):
         data = pd.DataFrame(
             {
                 "Temp": [70.0, 70.0],
@@ -403,9 +403,9 @@ class LeightonAnalysisTests(unittest.TestCase):
         result = calculate_leighton_ratio(data)
 
         self.assertTrue(
-            result["LR_quantified_relative_uncertainty"].eq(0.149).all()
+            result["LR_quantified_relative_uncertainty"].eq(0.316).all()
         )
-        expected = result["LR"].abs() * 0.149
+        expected = result["LR"].abs() * 0.316
         pd.testing.assert_series_equal(
             result["LR_quantified_absolute_uncertainty"],
             expected,
@@ -619,7 +619,11 @@ class LeightonAnalysisTests(unittest.TestCase):
                 summary["uncertainty"]["monitor_specific_aqs_qa_status"],
                 "not_retrieved_unverified",
             )
-            self.assertIn("partial", summary["uncertainty"]["scope"])
+            self.assertEqual(
+                summary["uncertainty"]["combined_quantified_relative_uncertainty"],
+                0.316,
+            )
+            self.assertIn("nominal sensitivity", summary["uncertainty"]["scope"])
             assumptions = summary["scientific_assumptions_to_validate"]
             self.assertEqual(
                 assumptions["j_calibration_method"],

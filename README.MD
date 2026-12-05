@@ -113,8 +113,8 @@ J(NO2), LR, and log10(LR); `summary.json` records the coefficient parameters
 and provenance. The default QC interval is 21.0–70.0 degrees, following Callum Flowerday's
 October 1, 2026 email. The quadratic fits six original NCAR TUV points plus
 five extended points at 50, 55, 60, 65, and 70 degrees, with reported fit
-agreement within about 0.5%. That fit agreement does not replace the provisional
-14.9% LR uncertainty budget or establish a universal instrument calibration. The interval can be
+agreement within about 0.5%. The uncertainty budget includes the fit agreement
+as one contribution. The interval can be
 changed with `--tuv-sza-min` and `--tuv-sza-max`; values outside it are retained
 and explicitly flagged as provisional extrapolations. This replaces the complete
 legacy `7.784e-5 * UV / 2.84 * 10` expression rather than adding another scale factor.
@@ -229,14 +229,18 @@ python leighton_relationship_analysis.py \
 
 ## Leighton-ratio uncertainty
 
-`lr_uncertainty.py` records Callum's August 31 provisional relative budget:
-UV measurement 5.5%, NO2 quantum yield 4%, NO2 absorption cross section 10%,
-NO measurement 2%, NO2 measurement 2%, NO + O3 kinetics 8%, and O3 measurement
-2%. These terms combine to 14.908% in quadrature; the requested rounded 14.9%
-is used in plots and row-level outputs. Absolute uncertainty is calculated for
-each observation as `abs(LR) * 0.149`, so every row retains its own LR-scaled
-error bar. The component budget and unrounded RSS remain in `summary.json` for
-auditability. This 14.9% value is a partial, provisional budget, not a complete
-monitor-specific uncertainty characterization. Monitor-specific AQS QA and
-uncertainty records have not been retrieved or verified for this analysis;
-`summary.json` preserves that status explicitly.
+`lr_uncertainty.py` records the fixed relative contributions from Section 2.2
+of the November 26 manuscript draft. These combine to 19.7% for J(NO2) and
+31.558% for LR in quadrature. Plots and row-level outputs use the rounded
+31.6% nominal LR sensitivity, calculated as `abs(LR) * 0.316` for each
+observation. `summary.json` records the components, unrounded RSS, and
+the status of monitor-specific AQS QA records.
+
+## Supplemental Figure S7
+
+After regenerating the two primary annual analyses, run
+`python scripts/plot_figure_s7.py` from the repository root. The figure uses
+positive-excess equivalent RO2 from both years, with point color showing the
+corresponding LR. The vertical axes display concentrations in units of
+10⁹ molecules cm⁻³. The script writes PDF and PNG versions to
+`output/manuscript_figures/`.

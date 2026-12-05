@@ -1,5 +1,10 @@
 # Callum calibration update — October 3, 2026
 
+This directory records the October calibration comparison and its original
+14.9% uncertainty. To reproduce that comparison, run the commands below
+from the quadratic-calibration commit (`5d4472d`). The current annual outputs use the
+November manuscript's 31.6% uncertainty.
+
 Applied the exact quadratic in Callum's October 1 email. Source data, filtering,
 UV alignment, kinetics, and provisional 14.9% relative LR uncertainty are unchanged.
 SZA support is now inclusive 21–70 degrees; extrapolated rows remain retained.
@@ -20,7 +25,7 @@ coverage. The 14.9% uncertainty is partial/provisional; monitor-specific QA rema
 unverified. No new chemistry interpretation or corrected-LR definition is asserted.
 Final journal figure formatting awaits Callum's figure/journal selection.
 
-Rerun commands (repository root):
+October rerun commands (snapshot repository root):
 
 ```sh
 python leighton_relationship_analysis.py --year 2024 --full-year --output-dir output/leighton_analysis_2024_unfiltered

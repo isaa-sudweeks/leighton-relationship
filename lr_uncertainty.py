@@ -28,19 +28,22 @@ CURRENTLY_UNQUANTIFIED_TERMS = (
     "long-term sensor drift for the measurement date",
 )
 
-# Provisional total budget supplied by Callum Flowerday on 2026-08-31.  The
-# rounded 14.9% total is used for reported intervals, as explicitly requested;
-# the components are retained so the total can be audited and revised later.
+# Fixed relative contributions in Section 2.2 of Flowerday et al.'s
+# 2026-11-26 manuscript draft. Use the reported rounded total for intervals.
 PROVISIONAL_LR_RELATIVE_UNCERTAINTIES = {
-    "UV measurement": 0.055,
-    "NO2 quantum yield": 0.04,
-    "NO2 absorption cross section": 0.10,
-    "NO measurement": 0.02,
-    "NO2 measurement": 0.02,
-    "NO + O3 kinetic term": 0.08,
-    "O3 measurement": 0.02,
+    "UV instrument": 0.055,
+    "NO2 absorption cross section": 0.03,
+    "NO2 quantum yield": 0.10,
+    "sensor cosine response": 0.05,
+    "quadratic TUV transfer fit": 0.005,
+    "irradiance-to-actinic-flux conversion": 0.15,
+    "NO measurement": 0.151,
+    "NO2 measurement": 0.151,
+    "NO + O3 kinetic term": 0.10,
+    "O3 measurement": 0.071,
 }
-PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY = 0.149
+PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY = 0.316
+LR_UNCERTAINTY_SOURCE = "Flowerday et al. manuscript draft, Section 2.2 (2026-11-26)"
 
 
 def combine_independent_relative_uncertainties(

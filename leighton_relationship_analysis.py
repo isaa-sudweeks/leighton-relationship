@@ -28,6 +28,7 @@ import pandas as pd
 
 from condition_statistics import generate_condition_report
 from lr_uncertainty import (
+    LR_UNCERTAINTY_SOURCE,
     PROVISIONAL_LR_RELATIVE_UNCERTAINTIES,
     PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY,
     add_quantified_lr_uncertainty,
@@ -649,7 +650,7 @@ def calculate_leighton_ratio(
     result = add_quantified_lr_uncertainty(
         result,
         {
-            "Callum 2026-08-31 provisional total LR uncertainty": (
+            LR_UNCERTAINTY_SOURCE: (
                 "provisional_total_lr_relative_uncertainty"
             )
         },
@@ -772,7 +773,10 @@ def plot_ratio_timeseries(
         elinewidth=0.8,
         capsize=2,
         alpha=0.82,
-        label="Hourly observation with provisional 14.9% LR uncertainty",
+        label=(
+            "Hourly observation with nominal "
+            f"{PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY:.1%} LR uncertainty"
+        ),
     )
     axis.axhline(
         1.0,
@@ -822,7 +826,7 @@ def plot_ratio_timeseries(
     fig.text(
         0.985,
         0.025,
-        "Error bars use the provisional 14.9% total relative LR uncertainty budget.",
+        "Error bars show the nominal propagated LR sensitivity.",
         ha="right",
         va="bottom",
         fontsize=8,
@@ -860,7 +864,10 @@ def plot_log_ratio_timeseries(
         elinewidth=0.7,
         capsize=1.5,
         alpha=0.72,
-        label="Hourly observation with transformed 14.9% interval",
+        label=(
+            "Hourly observation with transformed "
+            f"{PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY:.1%} interval"
+        ),
     )
     axis.axhline(0.0, color="#374151", linewidth=1.4, linestyle="--", label="LR = 1")
     axis.set_title(
@@ -1375,8 +1382,8 @@ def summarize(
         },
         "uncertainty": {
             "status": "provisional_total_relative_uncertainty",
-            "scope": "partial; not a complete monitor-specific uncertainty budget",
-            "source": "Callum Flowerday email dated 2026-08-31",
+            "scope": "nominal sensitivity under fixed relative assumptions",
+            "source": LR_UNCERTAINTY_SOURCE,
             "quantified_relative_components": (
                 PROVISIONAL_LR_RELATIVE_UNCERTAINTIES
             ),
@@ -1387,8 +1394,14 @@ def summarize(
                 PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY
             ),
             "combination_method": "root_sum_of_squares_assuming_independence",
-            "plot_interval_label": "provisional 14.9% total LR uncertainty",
-            "row_level_method": "absolute uncertainty = abs(LR) * 0.149",
+            "plot_interval_label": (
+                f"nominal {PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY:.1%} "
+                "total LR uncertainty"
+            ),
+            "row_level_method": (
+                "absolute uncertainty = abs(LR) * "
+                f"{PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY}"
+            ),
             "monitor_specific_aqs_qa_status": "not_retrieved_unverified",
         },
     }

@@ -167,22 +167,25 @@
   },
   "uncertainty": {
     "status": "provisional_total_relative_uncertainty",
-    "scope": "partial; not a complete monitor-specific uncertainty budget",
-    "source": "Callum Flowerday email dated 2026-08-31",
+    "scope": "nominal sensitivity under fixed relative assumptions",
+    "source": "Flowerday et al. manuscript draft, Section 2.2 (2026-11-26)",
     "quantified_relative_components": {
-      "UV measurement": 0.055,
-      "NO2 quantum yield": 0.04,
-      "NO2 absorption cross section": 0.1,
-      "NO measurement": 0.02,
-      "NO2 measurement": 0.02,
-      "NO + O3 kinetic term": 0.08,
-      "O3 measurement": 0.02
+      "UV instrument": 0.055,
+      "NO2 absorption cross section": 0.03,
+      "NO2 quantum yield": 0.1,
+      "sensor cosine response": 0.05,
+      "quadratic TUV transfer fit": 0.005,
+      "irradiance-to-actinic-flux conversion": 0.15,
+      "NO measurement": 0.151,
+      "NO2 measurement": 0.151,
+      "NO + O3 kinetic term": 0.1,
+      "O3 measurement": 0.071
     },
-    "components_rss_unrounded": 0.14908051515875576,
-    "combined_quantified_relative_uncertainty": 0.149,
+    "components_rss_unrounded": 0.3155835863919415,
+    "combined_quantified_relative_uncertainty": 0.316,
     "combination_method": "root_sum_of_squares_assuming_independence",
-    "plot_interval_label": "provisional 14.9% total LR uncertainty",
-    "row_level_method": "absolute uncertainty = abs(LR) * 0.149",
+    "plot_interval_label": "nominal 31.6% total LR uncertainty",
+    "row_level_method": "absolute uncertainty = abs(LR) * 0.316",
     "monitor_specific_aqs_qa_status": "not_retrieved_unverified"
   },
   "source_provenance": {
