@@ -30,20 +30,31 @@ the confirmed downstream excess-oxidation and radical-equivalent diagnostics.
   reported equivalent-RO2 and inferred-HO2 concentrations only where the
   stated positive-excess condition is satisfied.
 
+## October 1 calibration update (completed October 3, 2026)
+
+- [x] Replace the linear TUV/SZA calibration with Callum's eleven-point quadratic.
+- [x] Update calibration provenance and inclusive SZA support to 21–70 degrees;
+  retain and flag extrapolated observations outside this interval.
+- [x] Archive the old four annual outputs with SHA-256 hashes before regeneration.
+- [x] Rerun 2024 and 2025 primary and SR/CI analyses using the same inputs and
+  cached clearing-index history, preserving filters, kinetics, and uncertainty.
+- [x] Generate monthly and SZA/season comparisons with observation invariants.
+- [x] Send the refreshed annual plots to Callum (October 12 email).
+
 ## Next recommended task
 
-- [ ] Build the requested condition plots and correlation/statistics table from
-  the now-complete hourly diagnostics schema. Plot LR against every requested
-  predictor and equivalent RO2 against NOx, temperature, UV, solar radiation,
-  J, and clearing index; report sample count, Pearson and Spearman correlation,
-  and p-values with missing-value handling documented.
+Await Callum's scientific review and selected journal/figures before final
+presentation formatting. The September 19 status text above is historical;
+condition plots and statistics were subsequently implemented and delivered.
 
 ## Analysis foundations and full-period run
 
-- [x] Use 14.9% as the provisional total relative LR uncertainty in plots and
+- [x] Use 31.6% as the nominal relative LR uncertainty in plots and
   outputs, calculated point by point so the absolute uncertainty reflects each
-  observation. Implemented as `abs(LR) * 0.149`, with the supplied component
-  budget retained in output metadata.
+  observation. Implemented as `abs(LR) * 0.316`, with the manuscript
+  component budget retained in output metadata.
+- [x] Regenerate supplemental Figure S7 with equivalent RO2 in units of
+  10⁹ molecules cm⁻³.
 - [x] Use the JPL Evaluation 20 NO + O3 expression confirmed in Callum's
   September 16 email: `3.0e-12 * exp(-1500 / T)`.
 - [x] Incorporate the JPL uncertainty for the NO + O3 rate term if it can be
@@ -99,11 +110,11 @@ the confirmed downstream excess-oxidation and radical-equivalent diagnostics.
   full-year hourly LR plot.
 - [x] Produce monthly hourly log10(LR) plots and, if practical, a full-year
   hourly log10(LR) plot.
-- [ ] Plot LR against NO, NO2, O3, NOx, J, UV, solar radiation, SZA,
+- [x] Plot LR against NO, NO2, O3, NOx, J, UV, solar radiation, SZA,
   temperature, and clearing index using individual retained observations.
-- [ ] Plot equivalent ROx against NOx, temperature, UV, solar radiation, J,
+- [x] Plot equivalent ROx against NOx, temperature, UV, solar radiation, J,
   and clearing index using individual retained observations.
-- [ ] Create a correlation/statistics table for both LR and equivalent ROx
+- [x] Create a correlation/statistics table for both LR and equivalent ROx
   against the requested predictors, including at least sample count, Pearson
   correlation, Spearman correlation, and appropriate p-values.
 - [x] Retain separate non-SR/CI-filtered versions of representative plots for
@@ -137,8 +148,8 @@ the confirmed downstream excess-oxidation and radical-equivalent diagnostics.
 
 ## Final figures and review
 
-- [ ] Give Callum the first full-period diagnostics outputs and plots for
+- [x] Give Callum the first full-period diagnostics outputs and plots for
   scientific review before finalizing the presentation.
-- [ ] After review, rerun the analysis with any agreed changes.
+- [x] After review, rerun the analysis with any agreed changes.
 - [ ] Format final paper figures to the target journal's standards, including
   removing plot titles where required.

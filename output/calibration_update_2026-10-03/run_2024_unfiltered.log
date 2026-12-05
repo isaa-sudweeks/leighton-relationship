@@ -1,0 +1,16 @@
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/isaacsudweeks/.cache/fontconfig
+	/Users/isaacsudweeks/.fontconfig
+Matplotlib is building the font cache; this may take a moment.
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+Saved 758 analyzed rows to output/leighton_analysis_2024_unfiltered/leighton_ratio_2024_available_observations.parquet
+Saved 758 hourly diagnostics rows to output/leighton_analysis_2024_unfiltered/hourly_diagnostics_2024_available_observations.parquet
+Saved oxidative-regime summaries to output/leighton_analysis_2024_unfiltered/oxidative_regime_summary_2024_available_observations.csv
+Leighton ratio: median=0.578, p10=0.245, p90=1.590
+Clock windows: 758 rows from 10:00–16:00; 0 outside
+Saved figures to output/leighton_analysis_2024_unfiltered

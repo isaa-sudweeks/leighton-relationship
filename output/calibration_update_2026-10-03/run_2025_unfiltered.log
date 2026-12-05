@@ -1,0 +1,10 @@
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+Saved 403 analyzed rows to output/leighton_analysis_2025_unfiltered/leighton_ratio_2025_available_observations.parquet
+Saved 403 hourly diagnostics rows to output/leighton_analysis_2025_unfiltered/hourly_diagnostics_2025_available_observations.parquet
+Saved oxidative-regime summaries to output/leighton_analysis_2025_unfiltered/oxidative_regime_summary_2025_available_observations.csv
+Leighton ratio: median=1.082, p10=0.700, p90=1.896
+Clock windows: 403 rows from 10:00–16:00; 0 outside
+Saved figures to output/leighton_analysis_2025_unfiltered

@@ -1,0 +1,447 @@
+{
+  "configuration": {
+    "year": 2024,
+    "month": null,
+    "period": "year_available_observations",
+    "minimum_uv": 10.0,
+    "daytime_start": "10:00",
+    "daytime_end": "16:00",
+    "time_window_inclusive": "both",
+    "time_standard": "local_standard_time",
+    "minimum_no_ppb": 0.2,
+    "minimum_no_operator": ">",
+    "site_latitude_deg": 40.736389,
+    "site_longitude_deg": -111.872222,
+    "poc_selections": {
+      "NO": 2,
+      "NO2": 3,
+      "O3": 1,
+      "SR": 1,
+      "Temp": 1
+    },
+    "apply_sr_ci": true,
+    "sr_threshold_w_m2": 710.0,
+    "clearing_index_threshold": 1000,
+    "target_airshed": "Northern Wasatch Front",
+    "uv_hour_shift": null,
+    "uv_alignment_max_shift": 3,
+    "tuv_qc_sza_min_deg": 21.0,
+    "tuv_qc_sza_max_deg": 49.8,
+    "ci_history_path": "output/leighton_audit_followup_2026-07-28/full_available_ci_history_air_shed_5.parquet"
+  },
+  "row_accounting": {
+    "aqs_rows": 21888,
+    "aqs_year_rows": 8784,
+    "aqs_year_min_timestamp": "2024-01-01 00:00:00",
+    "aqs_year_max_timestamp": "2024-12-31 23:00:00",
+    "uv_source_min_timestamp": "2023-04-20 00:00:00",
+    "uv_source_max_timestamp": "2025-10-09 23:00:00",
+    "uv_alignment_method": "maximum_UV_SR_Pearson_correlation",
+    "uv_selected_shift_hours": 0,
+    "uv_alignment_candidates": [
+      {
+        "shift_hours": -3,
+        "paired_rows": 4508,
+        "uv_sr_pearson_r": 0.43366575508508265
+      },
+      {
+        "shift_hours": -2,
+        "paired_rows": 4507,
+        "uv_sr_pearson_r": 0.6521773521867108
+      },
+      {
+        "shift_hours": -1,
+        "paired_rows": 4507,
+        "uv_sr_pearson_r": 0.850017987651937
+      },
+      {
+        "shift_hours": 0,
+        "paired_rows": 4508,
+        "uv_sr_pearson_r": 0.9508969328771516
+      },
+      {
+        "shift_hours": 1,
+        "paired_rows": 4507,
+        "uv_sr_pearson_r": 0.8488667422414936
+      },
+      {
+        "shift_hours": 2,
+        "paired_rows": 4507,
+        "uv_sr_pearson_r": 0.6669593508885312
+      },
+      {
+        "shift_hours": 3,
+        "paired_rows": 4507,
+        "uv_sr_pearson_r": 0.4404480036161801
+      }
+    ],
+    "exact_uv_matches": 15552,
+    "period_rows": 8784,
+    "matched_period_min_timestamp": "2024-01-01 00:00:00",
+    "matched_period_max_timestamp": "2024-12-31 23:00:00",
+    "uv_threshold_rows": 1642,
+    "base_analysis_rows": 1111,
+    "primary_time_window_rows": 871,
+    "primary_no_threshold_rows": 87,
+    "sr_threshold_rows": 375,
+    "ci_history_path": "output/leighton_audit_followup_2026-07-28/full_available_ci_history_air_shed_5.parquet",
+    "ci_history_rows": 357,
+    "ci_history_min_date": "2024-03-06",
+    "ci_history_max_date": "2025-10-04",
+    "sr_ci_row_accounting": {
+      "input_rows": 871,
+      "sr_qualified_rows": 375,
+      "missing_ci_rows": 107,
+      "qualified_lower_bound_rows": 165,
+      "retained_rows": 103
+    },
+    "sr_ci_filtered_rows": 103,
+    "analysis_rows": 87,
+    "finite_ratio_rows": 87
+  },
+  "coverage": {
+    "analysis_min_timestamp": "2024-03-08 12:00:00",
+    "analysis_max_timestamp": "2024-09-27 11:00:00",
+    "months_with_retained_observations": [
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "months_without_retained_observations": [
+      1,
+      2,
+      4,
+      10,
+      11,
+      12
+    ],
+    "all_calendar_months_have_retained_observations": false,
+    "label": "available observations only; not complete retained-month coverage",
+    "source_limitations": [
+      "State UV source ends at 2025-10-09 23:00:00",
+      "Rows are retained only when UV, NO, NO2, O3, and temperature are available and pass declared filters.",
+      "SR/CI coverage is additionally limited by the clearing-index archive; see sr_ci_row_accounting."
+    ]
+  },
+  "all_observations": {
+    "count": 87,
+    "median": 0.8871896598212301,
+    "p10": 0.28867160954749926,
+    "p90": 1.9448650728592862,
+    "minimum": 0.1740450150504229,
+    "maximum": 2.9476757928786164
+  },
+  "daytime_window": {
+    "count": 87,
+    "median": 0.8871896598212301,
+    "p10": 0.28867160954749926,
+    "p90": 1.9448650728592862,
+    "minimum": 0.1740450150504229,
+    "maximum": 2.9476757928786164
+  },
+  "outside_window": {
+    "count": 0,
+    "median": null,
+    "p10": null,
+    "p90": null,
+    "minimum": null,
+    "maximum": null
+  },
+  "scientific_assumptions_to_validate": {
+    "j_calibration_method": "provisional_tuv_sza_linear",
+    "j_calibration_source": "Callum Flowerday 2026-08-14 Leighton_Relationship_J_NO2_Calibration_Handoff.docx, with 2026-08-18 email correction",
+    "uv_units": "W m^-2",
+    "solar_zenith_angle_units": "degrees",
+    "j_units": "s^-1",
+    "tuv_sza_intercept_m2_w_s": 0.0001538,
+    "tuv_sza_slope_m2_w_s_deg": 1.951e-06,
+    "tuv_provisional_qc_sza_range_deg": [
+      21.0,
+      49.8
+    ],
+    "tuv_sza_range_status": "documented_single_day_TUV_support_range",
+    "tuv_sza_range_basis": "six May 21, 2025 NCAR TUV calculations in Callum's 2026-08-14 handoff",
+    "sza_extrapolated_rows": 4,
+    "sza_method": "NOAA fractional-year solar-position approximation",
+    "no_o3_rate_constant_method": "JPL_20_arrhenius",
+    "no_o3_rate_constant_source": "JPL Evaluation 20, confirmed by Callum Flowerday 2026-09-16 email",
+    "no_o3_prefactor_cm3_molecule_s": 3e-12,
+    "no_o3_activation_over_r_k": 1500.0,
+    "generic_ro2_no_prefactor_cm3_molecule_s": 2.7e-12,
+    "generic_ro2_no_activation_over_r_k": 360.0,
+    "ho2_no_prefactor_cm3_molecule_s": 3.44e-12,
+    "ho2_no_activation_over_r_k": 260.0,
+    "state_uv_area_or_scale_correction": "none",
+    "fixed_pressure_pa": 87000.0,
+    "timestamp_join": "UV timestamp shifted by the selected integer-hour lag, then matched exactly to AQS Local Standard Time"
+  },
+  "uncertainty": {
+    "status": "provisional_total_relative_uncertainty",
+    "scope": "partial; not a complete monitor-specific uncertainty budget",
+    "source": "Callum Flowerday email dated 2026-08-31",
+    "quantified_relative_components": {
+      "UV measurement": 0.055,
+      "NO2 quantum yield": 0.04,
+      "NO2 absorption cross section": 0.1,
+      "NO measurement": 0.02,
+      "NO2 measurement": 0.02,
+      "NO + O3 kinetic term": 0.08,
+      "O3 measurement": 0.02
+    },
+    "components_rss_unrounded": 0.14908051515875576,
+    "combined_quantified_relative_uncertainty": 0.149,
+    "combination_method": "root_sum_of_squares_assuming_independence",
+    "plot_interval_label": "provisional 14.9% total LR uncertainty",
+    "row_level_method": "absolute uncertainty = abs(LR) * 0.149",
+    "monitor_specific_aqs_qa_status": "not_retrieved_unverified"
+  },
+  "source_provenance": {
+    "analysis_source_path": "data/downloads/Hawthorne/20240101_20260728_20260729T004631Z/aqs_analysis_ready.parquet",
+    "manifest_path": "data/downloads/Hawthorne/20240101_20260728_20260729T004631Z/manifest.json",
+    "manifest_status": "available",
+    "monitor_specific_aqs_qa": {
+      "status": "not_retrieved_unverified",
+      "note": "Monitor-specific AQS QA and uncertainty records were not retrieved for this analysis."
+    },
+    "download_id": "20240101_20260728_20260729T004631Z",
+    "requested_parameter_codes": [
+      "42601",
+      "42602",
+      "44201",
+      "62101",
+      "63301",
+      "63302"
+    ],
+    "returned_parameter_codes": [
+      "42601",
+      "42602",
+      "44201",
+      "62101",
+      "63301"
+    ],
+    "missing_parameter_codes": [
+      "63302"
+    ],
+    "smoke_indicator": {
+      "status": "pm25_not_requested_not_assessed",
+      "added_to_diagnostics": false,
+      "pm25_parameter_codes": [
+        "88101",
+        "88502"
+      ],
+      "requested_pm25_parameter_codes": [],
+      "available_pm25_parameter_codes": [],
+      "note": "PM2.5 was not requested for this source snapshot, so its site-level availability has not been assessed. No returned variable is designated as another defensible smoke indicator."
+    }
+  },
+  "hourly_diagnostics": {
+    "path": "hourly_diagnostics_2024_available_observations.parquet",
+    "rows": 87,
+    "columns": [
+      "datetime_local_standard",
+      "datetime_utc",
+      "NO",
+      "NO2",
+      "O3",
+      "NOx",
+      "UV",
+      "SR_W_m2",
+      "J",
+      "solar_zenith_angle_deg",
+      "Temp",
+      "clearing_index",
+      "LR",
+      "oxidative_regime",
+      "log10_LR",
+      "k_no_o3_cm3_molecule_s",
+      "P_o3_molecules_cm3_s",
+      "P_total_molecules_cm3_s",
+      "P_excess_molecules_cm3_s",
+      "fractional_excess_oxidation",
+      "k_ro2_no_cm3_molecule_s",
+      "ROx_equiv_molecules_cm3",
+      "k_ho2_no_cm3_molecule_s",
+      "HO2_inferred_signed_molecules_cm3",
+      "HO2_inferred_molecules_cm3",
+      "LR_gt_1p5",
+      "LR_gt_2",
+      "LR_robustly_gt_1"
+    ],
+    "units": {
+      "NO": "ppb",
+      "NO2": "ppb",
+      "O3": "ppm",
+      "NOx": "ppb",
+      "UV": "W m^-2",
+      "SR_W_m2": "W m^-2",
+      "J": "s^-1",
+      "solar_zenith_angle_deg": "degrees",
+      "Temp": "degrees F",
+      "clearing_index": "dimensionless",
+      "LR": "dimensionless",
+      "oxidative_regime": "categorical LR interval",
+      "log10_LR": "dimensionless",
+      "k_no_o3_cm3_molecule_s": "cm^3 molecule^-1 s^-1",
+      "P_o3_molecules_cm3_s": "molecule cm^-3 s^-1",
+      "P_total_molecules_cm3_s": "molecule cm^-3 s^-1",
+      "P_excess_molecules_cm3_s": "molecule cm^-3 s^-1",
+      "fractional_excess_oxidation": "dimensionless",
+      "k_ro2_no_cm3_molecule_s": "cm^3 molecule^-1 s^-1",
+      "ROx_equiv_molecules_cm3": "molecule cm^-3",
+      "k_ho2_no_cm3_molecule_s": "cm^3 molecule^-1 s^-1",
+      "HO2_inferred_signed_molecules_cm3": "molecule cm^-3",
+      "HO2_inferred_molecules_cm3": "molecule cm^-3",
+      "LR_gt_1p5": "boolean",
+      "LR_gt_2": "boolean",
+      "LR_robustly_gt_1": "boolean"
+    },
+    "derivations": {
+      "NOx": "NO + NO2",
+      "P_o3_molecules_cm3_s": "k_NO+O3 * [NO] * [O3]",
+      "P_total_molecules_cm3_s": "J(NO2) * [NO2]",
+      "P_excess_molecules_cm3_s": "P_total - P_o3",
+      "fractional_excess_oxidation": "1 - 1 / LR",
+      "ROx_equiv_molecules_cm3": "P_excess / (k_RO2+NO * [NO]); null unless P_excess > 0",
+      "HO2_inferred_signed_molecules_cm3": "P_excess / (k_HO2+NO * [NO])",
+      "HO2_inferred_molecules_cm3": "signed inferred HO2; null unless P_excess > 0",
+      "LR_robustly_gt_1": "LR - LR quantified absolute uncertainty > 1"
+    },
+    "clearing_index_availability": "joined from the smoke-management archive"
+  },
+  "oxidative_regimes": {
+    "path": "oxidative_regime_summary_2024_available_observations.csv",
+    "classification_column": "oxidative_regime",
+    "intervals": [
+      "LR < 1",
+      "1 <= LR < 1.5",
+      "1.5 <= LR < 2",
+      "LR >= 2"
+    ],
+    "classified_rows": 87,
+    "unclassified_rows": 0,
+    "counts": {
+      "LR < 1": 51,
+      "1 <= LR < 1.5": 14,
+      "1.5 <= LR < 2": 13,
+      "LR >= 2": 9
+    },
+    "variables": {
+      "NO": "ppb",
+      "NO2": "ppb",
+      "O3": "ppm",
+      "NOx": "ppb",
+      "J": "s^-1",
+      "UV": "W m^-2",
+      "SR_W_m2": "W m^-2",
+      "solar_zenith_angle_deg": "degrees",
+      "Temp": "degrees F",
+      "clearing_index": "dimensionless"
+    },
+    "statistics": [
+      "regime_rows",
+      "valid_count",
+      "missing_count",
+      "mean",
+      "std",
+      "min",
+      "p25",
+      "median",
+      "p75",
+      "max"
+    ],
+    "scope": "descriptive statistics only; no atmospheric interpretation"
+  },
+  "condition_report": {
+    "schema_version": 1,
+    "purpose": "Descriptive condition plots and pairwise correlations; no scientific interpretation",
+    "source": "hourly_diagnostics_2024_available_observations.parquet",
+    "context": "2024 available observations",
+    "input_rows": 87,
+    "relationships": 16,
+    "statistics": "condition_correlations.csv",
+    "plots": [
+      "lr_vs_no.png",
+      "lr_vs_no2.png",
+      "lr_vs_o3.png",
+      "lr_vs_nox.png",
+      "lr_vs_j.png",
+      "lr_vs_uv.png",
+      "lr_vs_solar_radiation.png",
+      "lr_vs_sza.png",
+      "lr_vs_temperature.png",
+      "lr_vs_clearing_index.png",
+      "rox_equiv_vs_nox.png",
+      "rox_equiv_vs_temperature.png",
+      "rox_equiv_vs_uv.png",
+      "rox_equiv_vs_solar_radiation.png",
+      "rox_equiv_vs_j.png",
+      "rox_equiv_vs_clearing_index.png"
+    ],
+    "status_counts": {
+      "ok": 16
+    },
+    "missing_value_policy": "Each relationship independently excludes rows where either value is missing, non-numeric, or non-finite.",
+    "statistics_policy": "Pearson r and two-sided p-value plus Spearman rho and two-sided p-value are reported only for at least three pairwise-valid rows with non-constant predictor and response."
+  },
+  "no_threshold_sensitivity": [
+    {
+      "minimum_no_ppb": 0.0,
+      "operator": ">",
+      "count": 103,
+      "median_lr": 1.045473839105465,
+      "p90_lr": 2.910602846342923,
+      "max_lr": 6.915065951944701
+    },
+    {
+      "minimum_no_ppb": 0.05,
+      "operator": ">",
+      "count": 103,
+      "median_lr": 1.045473839105465,
+      "p90_lr": 2.910602846342923,
+      "max_lr": 6.915065951944701
+    },
+    {
+      "minimum_no_ppb": 0.1,
+      "operator": ">",
+      "count": 96,
+      "median_lr": 0.9459897947678828,
+      "p90_lr": 2.460446277324407,
+      "max_lr": 3.911201561036086
+    },
+    {
+      "minimum_no_ppb": 0.2,
+      "operator": ">",
+      "count": 87,
+      "median_lr": 0.8871896598212301,
+      "p90_lr": 1.9448650728592862,
+      "max_lr": 2.9476757928786164
+    },
+    {
+      "minimum_no_ppb": 0.5,
+      "operator": ">",
+      "count": 72,
+      "median_lr": 0.6321359502770343,
+      "p90_lr": 1.4940556110237586,
+      "max_lr": 1.8278161823948824
+    },
+    {
+      "minimum_no_ppb": 1.0,
+      "operator": ">",
+      "count": 55,
+      "median_lr": 0.49653502117016535,
+      "p90_lr": 1.01921008372315,
+      "max_lr": 1.1584495884200199
+    }
+  ],
+  "ho2_diagnostic": {
+    "path": "ho2_inferred_diagnostic.png",
+    "positive_excess_rows": 36,
+    "signed_audit_rows": 87,
+    "reported_series": "HO2_inferred_molecules_cm3; populated only where P_excess_molecules_cm3_s > 0",
+    "audit_series": "HO2_inferred_signed_molecules_cm3",
+    "limitation": "No corrected Leighton relationship is calculated; its definition requires Callum/Jaron clarification."
+  }
+}

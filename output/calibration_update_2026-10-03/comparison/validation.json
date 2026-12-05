@@ -1,0 +1,46 @@
+[
+  {
+    "year": 2024,
+    "mode_name": "unfiltered",
+    "retained_rows": 758,
+    "unchanged_analysis_columns": 62,
+    "unchanged_diagnostics_columns": 14,
+    "identical_retained_timestamps": true,
+    "identical_configuration_except_sza_max": true,
+    "identical_row_accounting_coverage_provenance_uncertainty": true,
+    "lr_change_matches_calibration_coefficient_ratio": true
+  },
+  {
+    "year": 2024,
+    "mode_name": "sr_ci",
+    "retained_rows": 87,
+    "unchanged_analysis_columns": 67,
+    "unchanged_diagnostics_columns": 14,
+    "identical_retained_timestamps": true,
+    "identical_configuration_except_sza_max": true,
+    "identical_row_accounting_coverage_provenance_uncertainty": true,
+    "lr_change_matches_calibration_coefficient_ratio": true
+  },
+  {
+    "year": 2025,
+    "mode_name": "unfiltered",
+    "retained_rows": 403,
+    "unchanged_analysis_columns": 62,
+    "unchanged_diagnostics_columns": 14,
+    "identical_retained_timestamps": true,
+    "identical_configuration_except_sza_max": true,
+    "identical_row_accounting_coverage_provenance_uncertainty": true,
+    "lr_change_matches_calibration_coefficient_ratio": true
+  },
+  {
+    "year": 2025,
+    "mode_name": "sr_ci",
+    "retained_rows": 44,
+    "unchanged_analysis_columns": 67,
+    "unchanged_diagnostics_columns": 14,
+    "identical_retained_timestamps": true,
+    "identical_configuration_except_sza_max": true,
+    "identical_row_accounting_coverage_provenance_uncertainty": true,
+    "lr_change_matches_calibration_coefficient_ratio": true
+  }
+]

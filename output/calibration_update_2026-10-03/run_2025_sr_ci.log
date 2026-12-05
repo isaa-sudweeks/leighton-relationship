@@ -1,0 +1,13 @@
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+Warning: 39 rows are missing clearing index data (outside archive window or air shed mismatch).
+Excluded 178 rows with qualified clearing-index lower bounds such as '1000+'.
+SR/CI filter retained 76 of 632 rows (SR >= 710.0 W/m^2; CI <= 1000; air shed 5).
+Saved 44 analyzed rows to output/leighton_analysis_2025_sr_ci/leighton_ratio_2025_available_observations.parquet
+Saved 44 hourly diagnostics rows to output/leighton_analysis_2025_sr_ci/hourly_diagnostics_2025_available_observations.parquet
+Saved oxidative-regime summaries to output/leighton_analysis_2025_sr_ci/oxidative_regime_summary_2025_available_observations.csv
+Leighton ratio: median=1.459, p10=0.950, p90=2.077
+Clock windows: 44 rows from 10:00–16:00; 0 outside
+Saved figures to output/leighton_analysis_2025_sr_ci

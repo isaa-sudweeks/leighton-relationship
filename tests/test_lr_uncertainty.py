@@ -17,14 +17,14 @@ from lr_uncertainty import (
 
 
 class LeightonUncertaintyTests(unittest.TestCase):
-    def test_provisional_budget_matches_callum_august_31_email(self):
+    def test_provisional_budget_matches_manuscript_sensitivity(self):
         rss = combine_independent_relative_uncertainties(
             PROVISIONAL_LR_RELATIVE_UNCERTAINTIES.values()
         )
 
-        self.assertAlmostEqual(rss, 0.14908051515875576)
-        self.assertEqual(provisional_lr_relative_uncertainty(), 0.149)
-        self.assertEqual(PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY, 0.149)
+        self.assertAlmostEqual(rss, 0.3155835863919415)
+        self.assertEqual(provisional_lr_relative_uncertainty(), 0.316)
+        self.assertEqual(PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY, 0.316)
 
     def test_apogee_terms_combine_to_five_point_five_percent(self):
         expected = math.sqrt(5**2 + 0.5**2 + 1**2 + 2**2) / 100

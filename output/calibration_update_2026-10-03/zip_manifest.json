@@ -1,0 +1,14 @@
+[
+  {
+    "path": "output/calibration_update_2026-10-03/Leighton_2024_quadratic_review.zip",
+    "entries": 110,
+    "bytes": 8147139,
+    "sha256": "0c12208c75bb7a54aa241084c3ecfad0dcb6a1f6fee356a016deaf8b96e4089a"
+  },
+  {
+    "path": "output/calibration_update_2026-10-03/Leighton_2025_quadratic_review.zip",
+    "entries": 104,
+    "bytes": 6627948,
+    "sha256": "fdf02b4e72ee471473e4511b16ebd1344b03014e85bb68bb3f7dd510ef28a76e"
+  }
+]

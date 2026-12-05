@@ -28,6 +28,7 @@ import pandas as pd
 
 from condition_statistics import generate_condition_report
 from lr_uncertainty import (
+    LR_UNCERTAINTY_SOURCE,
     PROVISIONAL_LR_RELATIVE_UNCERTAINTIES,
     PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY,
     add_quantified_lr_uncertainty,
@@ -67,22 +68,22 @@ F298 = 1.07
 G_TEMPERATURE = 130.0
 LANGLEY_PER_MINUTE_TO_W_M2 = 41_840.0 / 60.0
 
-# Provisional state-UV transfer function from Callum Flowerday's August 14,
-# 2026 email, with the August 18 correction that it replaces the complete
-# archived ``7.784e-5 * UV / 2.84 * 10`` expression. UV is in W m^-2, solar
-# zenith angle is in degrees, and J(NO2) is in s^-1.
-TUV_SZA_INTERCEPT_M2_W_S = 1.538e-4
-TUV_SZA_SLOPE_M2_W_S_DEG = 1.951e-6
+# Provisional state-UV transfer function from Callum Flowerday's October 1,
+# 2026 email. This quadratic replaces the previous complete linear transfer
+# function. UV is in W m^-2, solar zenith angle is in degrees, and J(NO2) is
+# in s^-1. The reported approximately 0.5% fit agreement is not an uncertainty
+# budget and does not replace the provisional total LR uncertainty.
+TUV_SZA_INTERCEPT_M2_W_S = 1.94990958e-4
+TUV_SZA_SLOPE_M2_W_S_DEG = -6.56019924e-7
+TUV_SZA_QUADRATIC_M2_W_S_DEG2 = 3.74142627e-8
 J_CALIBRATION_SOURCE = (
-    "Callum Flowerday 2026-08-14 "
-    "Leighton_Relationship_J_NO2_Calibration_Handoff.docx, with 2026-08-18 "
-    "email correction"
+    "Callum Flowerday 2026-10-01 email, RE: Leighton Relationship Update"
 )
-# SZA support bounds documented for the six May 21, 2025 NCAR TUV calculations
-# used to derive the provisional single-day transfer function. These bounds do
-# not make the function a universal instrument calibration.
+# The six original May 21, 2025 NCAR TUV calculations were extended with five
+# points at 50, 55, 60, 65, and 70 degrees. These support bounds do not make
+# the function a universal instrument calibration.
 DEFAULT_TUV_QC_SZA_MIN_DEG = 21.0
-DEFAULT_TUV_QC_SZA_MAX_DEG = 49.8
+DEFAULT_TUV_QC_SZA_MAX_DEG = 70.0
 
 # Hawthorne AQS site 49-035-3006 coordinates from the source AQS snapshot.
 HAWTHORNE_LATITUDE_DEG = 40.736389
@@ -293,10 +294,11 @@ def calculate_tuv_j_no2(
     uv_w_m2: pd.Series,
     solar_zenith_angle_deg: pd.Series,
 ) -> tuple[pd.Series, pd.Series]:
-    """Apply Callum's provisional SZA-dependent TUV transfer function."""
+    """Apply Callum's provisional quadratic SZA-dependent TUV transfer function."""
     coefficient = (
         TUV_SZA_INTERCEPT_M2_W_S
         + TUV_SZA_SLOPE_M2_W_S_DEG * solar_zenith_angle_deg
+        + TUV_SZA_QUADRATIC_M2_W_S_DEG2 * solar_zenith_angle_deg**2
     )
     return coefficient * uv_w_m2, coefficient
 
@@ -561,7 +563,7 @@ def calculate_leighton_ratio(
         result["UV"],
         result["solar_zenith_angle_deg"],
     )
-    result["j_calibration_method"] = "provisional_tuv_sza_linear"
+    result["j_calibration_method"] = "provisional_tuv_sza_quadratic"
     result["tuv_sza_within_provisional_qc_range"] = result[
         "solar_zenith_angle_deg"
     ].between(
@@ -573,12 +575,13 @@ def calculate_leighton_ratio(
         "tuv_sza_within_provisional_qc_range"
     ]
     # Requested extrapolation flag; the calibration remains provisional because
-    # its documented support is a single Hawthorne day.
+    # its support uses the original Hawthorne-day calculations and the five
+    # additional high-SZA calculations supplied on October 1, 2026.
     result["tuv_sza_extrapolated"] = result[
         "tuv_sza_outside_provisional_qc_range"
     ]
     result["tuv_sza_range_basis"] = (
-        "documented_six_point_May_21_2025_NCAR_TUV_support_range"
+        "documented_eleven_point_NCAR_TUV_support_range_2026_10_01"
     )
 
     number_density = (
@@ -647,7 +650,7 @@ def calculate_leighton_ratio(
     result = add_quantified_lr_uncertainty(
         result,
         {
-            "Callum 2026-08-31 provisional total LR uncertainty": (
+            LR_UNCERTAINTY_SOURCE: (
                 "provisional_total_lr_relative_uncertainty"
             )
         },
@@ -770,7 +773,10 @@ def plot_ratio_timeseries(
         elinewidth=0.8,
         capsize=2,
         alpha=0.82,
-        label="Hourly observation with provisional 14.9% LR uncertainty",
+        label=(
+            "Hourly observation with nominal "
+            f"{PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY:.1%} LR uncertainty"
+        ),
     )
     axis.axhline(
         1.0,
@@ -820,7 +826,7 @@ def plot_ratio_timeseries(
     fig.text(
         0.985,
         0.025,
-        "Error bars use the provisional 14.9% total relative LR uncertainty budget.",
+        "Error bars show the nominal propagated LR sensitivity.",
         ha="right",
         va="bottom",
         fontsize=8,
@@ -858,7 +864,10 @@ def plot_log_ratio_timeseries(
         elinewidth=0.7,
         capsize=1.5,
         alpha=0.72,
-        label="Hourly observation with transformed 14.9% interval",
+        label=(
+            "Hourly observation with transformed "
+            f"{PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY:.1%} interval"
+        ),
     )
     axis.axhline(0.0, color="#374151", linewidth=1.4, linestyle="--", label="LR = 1")
     axis.set_title(
@@ -1332,21 +1341,23 @@ def summarize(
         "daytime_window": statistics(daytime),
         "outside_window": statistics(outside),
         "scientific_assumptions_to_validate": {
-            "j_calibration_method": "provisional_tuv_sza_linear",
+            "j_calibration_method": "provisional_tuv_sza_quadratic",
             "j_calibration_source": J_CALIBRATION_SOURCE,
             "uv_units": "W m^-2",
             "solar_zenith_angle_units": "degrees",
             "j_units": "s^-1",
             "tuv_sza_intercept_m2_w_s": TUV_SZA_INTERCEPT_M2_W_S,
             "tuv_sza_slope_m2_w_s_deg": TUV_SZA_SLOPE_M2_W_S_DEG,
+            "tuv_sza_quadratic_m2_w_s_deg2": TUV_SZA_QUADRATIC_M2_W_S_DEG2,
             "tuv_provisional_qc_sza_range_deg": [
                 config.tuv_qc_sza_min_deg,
                 config.tuv_qc_sza_max_deg,
             ],
-            "tuv_sza_range_status": "documented_single_day_TUV_support_range",
+            "tuv_sza_range_status": "documented_extended_TUV_support_range",
             "tuv_sza_range_basis": (
-                "six May 21, 2025 NCAR TUV calculations in Callum's "
-                "2026-08-14 handoff"
+                "six original May 21, 2025 NCAR TUV calculations plus five "
+                "points at 50, 55, 60, 65, and 70 degrees in Callum's "
+                "2026-10-01 email"
             ),
             "sza_extrapolated_rows": int(data["tuv_sza_extrapolated"].sum()),
             "sza_method": "NOAA fractional-year solar-position approximation",
@@ -1371,8 +1382,8 @@ def summarize(
         },
         "uncertainty": {
             "status": "provisional_total_relative_uncertainty",
-            "scope": "partial; not a complete monitor-specific uncertainty budget",
-            "source": "Callum Flowerday email dated 2026-08-31",
+            "scope": "nominal sensitivity under fixed relative assumptions",
+            "source": LR_UNCERTAINTY_SOURCE,
             "quantified_relative_components": (
                 PROVISIONAL_LR_RELATIVE_UNCERTAINTIES
             ),
@@ -1383,8 +1394,14 @@ def summarize(
                 PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY
             ),
             "combination_method": "root_sum_of_squares_assuming_independence",
-            "plot_interval_label": "provisional 14.9% total LR uncertainty",
-            "row_level_method": "absolute uncertainty = abs(LR) * 0.149",
+            "plot_interval_label": (
+                f"nominal {PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY:.1%} "
+                "total LR uncertainty"
+            ),
+            "row_level_method": (
+                "absolute uncertainty = abs(LR) * "
+                f"{PROVISIONAL_TOTAL_LR_RELATIVE_UNCERTAINTY}"
+            ),
             "monitor_specific_aqs_qa_status": "not_retrieved_unverified",
         },
     }
@@ -1676,7 +1693,7 @@ def parse_args() -> argparse.Namespace:
         type=float,
         default=DEFAULT_TUV_QC_SZA_MIN_DEG,
         help=(
-            "lower bound of the documented May 21, 2025 TUV calculation "
+            "lower bound of the documented October 1, 2026 extended TUV "
             "support range (degrees)"
         ),
     )
@@ -1685,7 +1702,7 @@ def parse_args() -> argparse.Namespace:
         type=float,
         default=DEFAULT_TUV_QC_SZA_MAX_DEG,
         help=(
-            "upper bound of the documented May 21, 2025 TUV calculation "
+            "upper bound of the documented October 1, 2026 extended TUV "
             "support range (degrees)"
         ),
     )

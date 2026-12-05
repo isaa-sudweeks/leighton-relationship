@@ -26,7 +26,7 @@
     "uv_hour_shift": null,
     "uv_alignment_max_shift": 3,
     "tuv_qc_sza_min_deg": 21.0,
-    "tuv_qc_sza_max_deg": 49.8,
+    "tuv_qc_sza_max_deg": 70.0,
     "ci_history_path": null
   },
   "row_accounting": {
@@ -114,19 +114,19 @@
   },
   "all_observations": {
     "count": 758,
-    "median": 0.5467118620173099,
-    "p10": 0.24408829507873026,
-    "p90": 1.586118879804353,
-    "minimum": 0.1436666182159394,
-    "maximum": 2.9476757928786164
+    "median": 0.5775654465061948,
+    "p10": 0.2445138046502674,
+    "p90": 1.5898384835359274,
+    "minimum": 0.14363178015911737,
+    "maximum": 2.8956357209115566
   },
   "daytime_window": {
     "count": 758,
-    "median": 0.5467118620173099,
-    "p10": 0.24408829507873026,
-    "p90": 1.586118879804353,
-    "minimum": 0.1436666182159394,
-    "maximum": 2.9476757928786164
+    "median": 0.5775654465061948,
+    "p10": 0.2445138046502674,
+    "p90": 1.5898384835359274,
+    "minimum": 0.14363178015911737,
+    "maximum": 2.8956357209115566
   },
   "outside_window": {
     "count": 0,
@@ -137,20 +137,21 @@
     "maximum": null
   },
   "scientific_assumptions_to_validate": {
-    "j_calibration_method": "provisional_tuv_sza_linear",
-    "j_calibration_source": "Callum Flowerday 2026-08-14 Leighton_Relationship_J_NO2_Calibration_Handoff.docx, with 2026-08-18 email correction",
+    "j_calibration_method": "provisional_tuv_sza_quadratic",
+    "j_calibration_source": "Callum Flowerday 2026-10-01 email, RE: Leighton Relationship Update",
     "uv_units": "W m^-2",
     "solar_zenith_angle_units": "degrees",
     "j_units": "s^-1",
-    "tuv_sza_intercept_m2_w_s": 0.0001538,
-    "tuv_sza_slope_m2_w_s_deg": 1.951e-06,
+    "tuv_sza_intercept_m2_w_s": 0.000194990958,
+    "tuv_sza_slope_m2_w_s_deg": -6.56019924e-07,
+    "tuv_sza_quadratic_m2_w_s_deg2": 3.74142627e-08,
     "tuv_provisional_qc_sza_range_deg": [
       21.0,
-      49.8
+      70.0
     ],
-    "tuv_sza_range_status": "documented_single_day_TUV_support_range",
-    "tuv_sza_range_basis": "six May 21, 2025 NCAR TUV calculations in Callum's 2026-08-14 handoff",
-    "sza_extrapolated_rows": 264,
+    "tuv_sza_range_status": "documented_extended_TUV_support_range",
+    "tuv_sza_range_basis": "six original May 21, 2025 NCAR TUV calculations plus five points at 50, 55, 60, 65, and 70 degrees in Callum's 2026-10-01 email",
+    "sza_extrapolated_rows": 14,
     "sza_method": "NOAA fractional-year solar-position approximation",
     "no_o3_rate_constant_method": "JPL_20_arrhenius",
     "no_o3_rate_constant_source": "JPL Evaluation 20, confirmed by Callum Flowerday 2026-09-16 email",
@@ -166,22 +167,25 @@
   },
   "uncertainty": {
     "status": "provisional_total_relative_uncertainty",
-    "scope": "partial; not a complete monitor-specific uncertainty budget",
-    "source": "Callum Flowerday email dated 2026-08-31",
+    "scope": "nominal sensitivity under fixed relative assumptions",
+    "source": "Flowerday et al. manuscript draft, Section 2.2 (2026-11-26)",
     "quantified_relative_components": {
-      "UV measurement": 0.055,
-      "NO2 quantum yield": 0.04,
-      "NO2 absorption cross section": 0.1,
-      "NO measurement": 0.02,
-      "NO2 measurement": 0.02,
-      "NO + O3 kinetic term": 0.08,
-      "O3 measurement": 0.02
+      "UV instrument": 0.055,
+      "NO2 absorption cross section": 0.03,
+      "NO2 quantum yield": 0.1,
+      "sensor cosine response": 0.05,
+      "quadratic TUV transfer fit": 0.005,
+      "irradiance-to-actinic-flux conversion": 0.15,
+      "NO measurement": 0.151,
+      "NO2 measurement": 0.151,
+      "NO + O3 kinetic term": 0.1,
+      "O3 measurement": 0.071
     },
-    "components_rss_unrounded": 0.14908051515875576,
-    "combined_quantified_relative_uncertainty": 0.149,
+    "components_rss_unrounded": 0.3155835863919415,
+    "combined_quantified_relative_uncertainty": 0.316,
     "combination_method": "root_sum_of_squares_assuming_independence",
-    "plot_interval_label": "provisional 14.9% total LR uncertainty",
-    "row_level_method": "absolute uncertainty = abs(LR) * 0.149",
+    "plot_interval_label": "nominal 31.6% total LR uncertainty",
+    "row_level_method": "absolute uncertainty = abs(LR) * 0.316",
     "monitor_specific_aqs_qa_status": "not_retrieved_unverified"
   },
   "source_provenance": {
@@ -309,10 +313,10 @@
     "classified_rows": 758,
     "unclassified_rows": 0,
     "counts": {
-      "LR < 1": 562,
-      "1 <= LR < 1.5": 100,
-      "1.5 <= LR < 2": 63,
-      "LR >= 2": 33
+      "LR < 1": 559,
+      "1 <= LR < 1.5": 103,
+      "1.5 <= LR < 2": 64,
+      "LR >= 2": 32
     },
     "variables": {
       "NO": "ppb",
@@ -378,54 +382,54 @@
       "minimum_no_ppb": 0.0,
       "operator": ">",
       "count": 871,
-      "median_lr": 0.6028510614898547,
-      "p90_lr": 2.7866525472998505,
-      "max_lr": 6.915065951944701
+      "median_lr": 0.6251989234342266,
+      "p90_lr": 2.80333874063137,
+      "max_lr": 6.787514768573593
     },
     {
       "minimum_no_ppb": 0.05,
       "operator": ">",
       "count": 871,
-      "median_lr": 0.6028510614898547,
-      "p90_lr": 2.7866525472998505,
-      "max_lr": 6.915065951944701
+      "median_lr": 0.6251989234342266,
+      "p90_lr": 2.80333874063137,
+      "max_lr": 6.787514768573593
     },
     {
       "minimum_no_ppb": 0.1,
       "operator": ">",
       "count": 807,
-      "median_lr": 0.5705447978390114,
-      "p90_lr": 1.96859943630964,
-      "max_lr": 3.911201561036086
+      "median_lr": 0.5943304462997657,
+      "p90_lr": 1.9554254140386076,
+      "max_lr": 3.846890130720278
     },
     {
       "minimum_no_ppb": 0.2,
       "operator": ">",
       "count": 758,
-      "median_lr": 0.5467118620173099,
-      "p90_lr": 1.586118879804353,
-      "max_lr": 2.9476757928786164
+      "median_lr": 0.5775654465061948,
+      "p90_lr": 1.5898384835359274,
+      "max_lr": 2.8956357209115566
     },
     {
       "minimum_no_ppb": 0.5,
       "operator": ">",
       "count": 654,
-      "median_lr": 0.4863702746739594,
-      "p90_lr": 1.1223195011208589,
-      "max_lr": 1.8889842434638349
+      "median_lr": 0.4946792697111809,
+      "p90_lr": 1.1294772015710104,
+      "max_lr": 1.866726570174225
     },
     {
       "minimum_no_ppb": 1.0,
       "operator": ">",
       "count": 576,
-      "median_lr": 0.44590153486165335,
-      "p90_lr": 0.8750957533013486,
-      "max_lr": 1.485647231383116
+      "median_lr": 0.4556630176487032,
+      "p90_lr": 0.8884535551588799,
+      "max_lr": 1.4710057318696128
     }
   ],
   "ho2_diagnostic": {
     "path": "ho2_inferred_diagnostic.png",
-    "positive_excess_rows": 196,
+    "positive_excess_rows": 199,
     "signed_audit_rows": 758,
     "reported_series": "HO2_inferred_molecules_cm3; populated only where P_excess_molecules_cm3_s > 0",
     "audit_series": "HO2_inferred_signed_molecules_cm3",
